@@ -14,4 +14,6 @@ When you press "Permit join" in Zigbee2MQTT, a device that comes back while pair
 
 Turn on Availability in Zigbee2MQTT's settings, and its own online or offline view shows beside Device Sentinel's. Zigbee2MQTT waits 10 minutes before calling a mains device offline, and 25 hours for a battery device, so Device Sentinel usually spots a dead sensor first. "Online" beside a frozen device isn't a contradiction; "offline" confirms it.
 
+![Zigbee2MQTT at 5:29 PM with the door open: battery 100%, last seen 3 hours ago, still online](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Zigbee2MQTT%20-%20Door%20Laundry%20Still%20Online.png)
+
 Device Sentinel reads one Zigbee2MQTT instance.

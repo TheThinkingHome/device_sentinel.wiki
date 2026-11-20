@@ -2,7 +2,7 @@ The Daily Brief answers two questions each morning: what is wrong, and what happ
 
 It arrives by email on your schedule ([Notifications and Daily Brief](Notifications-and-Daily-Brief)), and the dashboard's Daily Brief tab shows it for any of the last fourteen days.
 
-![A Device Sentinel Daily Brief as it arrives by email](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Sentinel%20Daily%20Brief%20Hard%20Copy.png)
+![The Daily Brief tab: today's Problem List, worst first, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
 ## What It Tells You
 

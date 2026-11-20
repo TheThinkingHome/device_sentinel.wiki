@@ -2,7 +2,7 @@ Device Sentinel tells you when a device in your house stops working, before an a
 
 Home Assistant can't tell a quiet sensor from a dead one. A door sensor with a flat battery keeps reading "closed". A leak sensor that dropped off the network looks just as calm as one that is fine. Device Sentinel learns how each of your devices normally behaves and tells you, once, when one goes silent, drops off, runs its battery down or loses its signal.
 
-![A motion sensor that stopped reporting: it usually reports every 20 minutes, and Device Sentinel calls it frozen after 64 minutes](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20Motion%20Bath%20-%20Frozen.png)
+![A door sensor that stopped reporting: it usually reports about once an hour, and Device Sentinel calls it frozen after 2.4 hours of silence](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Frozen.png)
 
 ## Start Here
 

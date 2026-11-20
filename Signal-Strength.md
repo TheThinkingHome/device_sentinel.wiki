@@ -17,6 +17,10 @@ It needs 21 days of readings to learn a device's normal. Until then the device i
 
 A weak day on its own raises no alert. You see it on Signal Trends and on the device's page, in Advanced view.
 
+The same door sensor's link quality dropped at the start of November and never recovered. Three weeks later, it stopped reporting. The weak days raised no alert, but Signal Trends and the device's page showed the trouble coming.
+
+![A door sensor's link quality over four months, dropping at the start of November, three weeks before it stopped reporting](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Signal.png)
+
 ## Tune It
 
 - **"Bad Day Drop, LQI"** and **"Bad Day Drop, RSSI":** how far the signal must fall to mark a bad day. Raise them to mark fewer days.

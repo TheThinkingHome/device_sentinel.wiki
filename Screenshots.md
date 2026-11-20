@@ -5,7 +5,7 @@ See what Device Sentinel looks like before you install it. Each picture is from 
 
 The Daily Brief tab: what is wrong, and what happened.
 
-![The Daily Brief tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Daily%20Brief.png)
+![The Daily Brief tab: today's Problem List, worst first, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
 Battery Trends: low batteries, falling batteries and the time each has left.
 
@@ -21,21 +21,23 @@ The Integrations tab, and one integration's own page.
 
 ![An integration's page](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Integration%20Detail.png)
 
+The Networks tab, with the Wi-Fi networks the server hears beside your Zigbee channels.
+
+![The Networks tab: the Wi-Fi networks the server hears beside the Zigbee channels, and each network with its devices and last outage](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Network%20Tab.png)
+
 The Devices tab.
 
 ![The Devices tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Devices.png)
 
-The Recommendations tab, and a card opened to set each device's power source.
+The Recommendations tab, with a card naming a clearer Wi-Fi channel.
 
-![The Recommendations tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Recommendations.png)
-
-![A Recommendations card opened](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Recommendations%20Open.png)
+![A Recommendations card naming a clearer Wi-Fi channel](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Recommendations%20Open.png)
 
 ## A Device's Page
 
 One device, with what is wrong and the buttons to fix it.
 
-![A device's page](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail.png)
+![A device's page: a door sensor reported frozen](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Frozen.png)
 
 The bar at the top: green while all is normal, yellow when the device is quieter than usual, red when it is frozen.
 
@@ -59,7 +61,7 @@ How often the device reports, its battery and its signal, over time.
 
 ![The reporting chart](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail%20Rhythm%20Chart.png)
 
-![The battery chart](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail%20Battery%20Chart.png)
+![A door sensor's battery over 132 days: falling about 1.5 points a week, now under its 15% threshold, with about 5 to 7 weeks left](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Chart%20-%20Below%20Threshold.png)
 
 ![The signal chart](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail%20Signal%20Chart.png)
 
@@ -79,11 +81,7 @@ A Repair card, shown only when Device Sentinel fixed a problem with itself.
 
 ![A Repair card](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Repair%20Card%20Damaged%20Data%20File.png)
 
-## The Daily Brief and Your Automations
-
-The Daily Brief as it arrives by email.
-
-![The Daily Brief by email](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Sentinel%20Daily%20Brief%20Hard%20Copy.png)
+## Your Automations
 
 An automation that power-cycles a frozen presence sensor.
 

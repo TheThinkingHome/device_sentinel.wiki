@@ -1,6 +1,6 @@
 The dashboard shows what is wrong in your house and lets you fix most of it from one page in your Home Assistant sidebar. Only administrators see it.
 
-![The Device Sentinel dashboard, open on the Daily Brief tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Daily%20Brief.png)
+![The Device Sentinel dashboard, open on the Daily Brief tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
 ## Simple or Advanced
 
@@ -22,7 +22,7 @@ Click any device or integration name to open its page. The buttons at the top ar
 
 Everything about one device, and the buttons to fix it.
 
-![A device's page on the dashboard](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail.png)
+![A device's page on the dashboard: a door sensor reported frozen](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Frozen.png)
 
 - **Status and the bar:** whether it's reporting, frozen, unavailable or never reported. The bar is green while all is normal, yellow when the device is quieter than usual, red when frozen, and gray when unavailable or muted.
 - **Type, area and power:** "Not Set" means nobody has set it. Click it to set it. A battery type covers each device of the same model, so a low battery warning can name the battery to buy.

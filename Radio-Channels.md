@@ -4,6 +4,8 @@ Zigbee, Thread and 2.4 GHz Wi-Fi share the same airwaves. When a Wi-Fi network s
 
 **On the Networks tab.** A chart, What the Server Hears, shows the Wi-Fi networks your Home Assistant server hears, each as wide as its channel and as tall as its signal. Yours are in colour and your neighbours' in grey. Zigbee channels 11 to 26 run along the top, with your Zigbee and Thread networks marked. A Wi-Fi network turns red where it covers one of your channels and is yours, or is a neighbour's heard strongly.
 
+![The Networks tab: the Wi-Fi networks the server hears beside the Zigbee channels, and each network with its devices and last outage](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Network%20Tab.png)
+
 **On a device's page.** A Radio Channel row names its channel, such as "Zigbee channel 11, from Zigbee2MQTT". If a strong Wi-Fi network covers that channel and you can do something about it, the row says so.
 
 ## Move to a Clearer Channel
@@ -11,6 +13,8 @@ Zigbee, Thread and 2.4 GHz Wi-Fi share the same airwaves. When a Wi-Fi network s
 When your Wi-Fi covers one of your Zigbee or Thread channels, a card on the Recommendations tab names a clearer Wi-Fi channel, such as:
 
 "Your Wi-Fi on channel 4 overlaps a neighbour's network on channel 1, heard at 52%. If your router lets you choose, channel 6 is clearer."
+
+![A Recommendations card naming a clearer Wi-Fi channel](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Recommendations%20Open.png)
 
 Change it in your router's settings. Only channels 1, 6 and 11 are offered, because they don't overlap each other. A mesh router that picks its own channel may change it back.
 

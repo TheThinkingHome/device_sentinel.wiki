@@ -18,6 +18,14 @@ You may also see:
 - **Never reported:** Device Sentinel hasn't heard from it once in the 48 hours since it first saw it. It is often an old entry you can delete.
 - **Short drop-outs:** it keeps disappearing for a few minutes at a time. [Signal Strength](Signal-Strength) explains what to check.
 
+## A Real Example
+
+A door sensor in our laundry room checks in about once an hour. Twice in November it went quiet for 1.7 hours and came back on its own, inside its window, so nothing was reported. On 20 November it went quiet at 1:30 PM, and Device Sentinel reported it frozen at 3:54 PM. The door was open. Home Assistant still showed it closed, and Zigbee2MQTT still showed it online.
+
+![The sensor's gaps over 14 days: two quiet spells of 1.7 hours that came back inside the window, and the gap that began at 1:30 PM](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Gaps.png)
+
+![Zigbee2MQTT at 5:29 PM with the door open: battery 100%, last seen 3 hours ago, still online](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Zigbee2MQTT%20-%20Door%20Laundry%20Still%20Online.png)
+
 ## Make It More Accurate
 
 **Turn on Last Seen.** Many integrations ship a device's Last Seen sensor switched off, and it is the surest sign that a device is alive. The dashboard's Recommendations tab lists these devices, with a button to turn each one on.

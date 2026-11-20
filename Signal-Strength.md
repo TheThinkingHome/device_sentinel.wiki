@@ -1,0 +1,35 @@
+# Signal Strength
+
+A device on a weak radio link fails now and then: a light that misses a command, a sensor that disappears for a few minutes. Device Sentinel shows you which links are weakening, so you can add a router or move a device before it fails for good.
+
+Find the settings under Settings, Devices & services, Device Sentinel, Configure, Signal Strength.
+
+## Each Device Against Its Own Normal
+
+There's no single number for a healthy signal. A sensor two rooms from the coordinator can live its whole life at a level that would mean trouble for one beside it. So Device Sentinel compares each device only with its own recent days, in LQI (higher is better) or RSSI (closer to zero is better).
+
+It needs 21 days of readings to learn a device's normal. Until then the device is listed under Still Learning on the dashboard's Signal Trends tab, with the day its trend starts.
+
+![A device's radio link against its own normal](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Signal%20Failing%20-%20Temperature%20Living%20Room.png)
+
+## What You'll Hear About
+
+- **Short drop-outs:** a device that disappears for a few minutes and comes back, twice or more in 12 hours. It goes on the [Problem List](The-Problem-List) once Device Sentinel has learned the device, after about a week. Check its signal, and the router it connects through.
+- **A stuck reading:** a signal stuck at the very end of the scale for three days means the device stopped reporting its signal. It goes on the Problem List as "signal railed".
+
+A weak day on its own raises no alert. You see it on Signal Trends and on the device's page, in Advanced view.
+
+## Tune It
+
+- **"Bad Day Drop, LQI"** and **"Bad Day Drop, RSSI":** how far the signal must fall to mark a bad day. Raise them to mark fewer days.
+- **"Bad Day Sensitivity":** how unusual the fall must be for that device. Lower it to mark more days.
+- **"Days of Signal History":** how many past days set the device's normal.
+- **"Short Drop-Out Limit (Minutes)":** how long a device may vanish and still count as a short drop-out.
+
+## Mute a Device for Signal
+
+The "Signal Muting" lists stop signal reports, short drop-outs included, for a device and nothing else. You can also press "Mute signal" on its page or on the Problem List.
+
+## Crowded Radio Channels
+
+Zigbee and 2.4 GHz Wi-Fi share the same airwaves. If several devices show weak links at once, [Radio Channels](Radio-Channels) shows whether a Wi-Fi network is in the way.

@@ -1,0 +1,5 @@
+[![Device Sentinel. Finds the devices that have stopped reporting. The Thinking Home, by James Lander.](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/device-sentinel-footer-dark.png)](https://github.com/TheThinkingHome/device_sentinel)
+
+Device Sentinel is brought to you by James Lander at [The Thinking Home](https://xeazy.com). Read the story behind it: [Stop Silent Failures: Why Your Smart Home Needs Device Sentinel](https://xeazy.com/reliable-home-assistant-dead-sensor-detection/).
+
+[Overview](https://github.com/TheThinkingHome/device_sentinel/blob/main/docs/OVERVIEW.md) · [Repository](https://github.com/TheThinkingHome/device_sentinel) · [Report an Issue](https://github.com/TheThinkingHome/device_sentinel/issues) · [Releases](https://github.com/TheThinkingHome/device_sentinel/releases) · [The Sentinel Blueprints](https://github.com/TheThinkingHome/Automations) - Licensed under [GPL-3.0-or-later](https://github.com/TheThinkingHome/device_sentinel/blob/main/LICENSE). Copyright © 2026 James Lander.

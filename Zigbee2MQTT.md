@@ -1,0 +1,19 @@
+# Zigbee2MQTT
+
+Device Sentinel gets the most from Zigbee2MQTT, with nothing to set up. Your Zigbee devices are watched for going quiet, flat batteries and weak signal from the day you install.
+
+## One Alert When the Coordinator Stops
+
+If your coordinator crashes or loses power, you get one line naming it and counting the devices behind it, not an alert for each light, plug and door sensor. A "Bridge: Zigbee2MQTT" sensor shows whether it is running.
+
+![The Bridge: Zigbee2MQTT sensor and the Broker: MQTT sensor beneath it](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/sensor.device_sentinel_bridge%20&%20_broker.png)
+
+## Your Repairs Are Recognized
+
+When you press "Permit join" in Zigbee2MQTT, a device that comes back while pairing is open is treated as your fix. The long gap doesn't teach Device Sentinel to wait longer for that device. For a fix Zigbee2MQTT can't see, such as a battery swap, use [Maintenance Mode](Maintenance-Mode).
+
+## A Second Opinion
+
+Turn on Availability in Zigbee2MQTT's settings, and its own online or offline view shows beside Device Sentinel's. Zigbee2MQTT waits 10 minutes before calling a mains device offline, and 25 hours for a battery device, so Device Sentinel usually spots a dead sensor first. "Online" beside a frozen device isn't a contradiction; "offline" confirms it.
+
+Device Sentinel reads one Zigbee2MQTT instance.

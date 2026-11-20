@@ -1,0 +1,31 @@
+# Extended Diagnostics
+
+Own a hub or integration that Device Sentinel doesn't fully support yet? This screen lets you collect the readings that support is built from. Nobody working on Device Sentinel owns one of everything, so your house can make it better for everyone with the same hardware.
+
+Find it under Settings, Devices & services, Device Sentinel, Configure, Extended Diagnostics.
+
+## What Turning It On Does
+
+Ticking hardware under "Hardware to Study" adds its readings to your diagnostics download. It raises no alerts and changes nothing about how Device Sentinel behaves. Nothing is sent anywhere unless you attach the file to an issue yourself.
+
+The list shows only hardware found on your system. "Problem Sensors and Polling" appears on every system.
+
+## How to Send Your Data
+
+1. **Tick the hardware** you'd like supported.
+2. **Live with it for two days,** so the readings show an ordinary day.
+3. **Run a test or two,** and write down the time: take the battery out of a sensor until it shows frozen, unplug a plug for 10 minutes, or unplug your hub for 10 minutes.
+4. **Download your diagnostics:** Settings, Devices & services, Device Sentinel, the three-dot menu, "Download diagnostics".
+5. **Open an issue** on the [repository](https://github.com/TheThinkingHome/device_sentinel/issues), titled with the hardware, such as "Extended Diagnostics: Z-Wave". Say what you tested and when, and attach the file.
+
+To stop, untick the hardware. What was collected is removed at midnight.
+
+## Your Privacy
+
+The download never holds your email addresses, passwords, home network addresses, Wi-Fi network names or the full MAC address of any device.
+
+"Share Names in Diagnostics" decides whether your device, entity, area and label names are in it. They're shared by default, because names make a problem easier to talk about. Turn it off and each name becomes a placeholder, such as "Device 37". A file called `diagnostics_key.md`, in the `config/device_sentinel` folder, lists each placeholder beside its real name, so you can read your own download. Keep that file to yourself.
+
+## Ask for Hardware That Isn't Listed
+
+Open an issue titled "Extend support for *name*". Say what it is, what Device Sentinel does with its devices today, and what you'd like it to do.

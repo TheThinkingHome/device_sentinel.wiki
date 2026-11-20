@@ -1,0 +1,43 @@
+# The Dashboard
+
+The dashboard shows what is wrong in your house and lets you fix most of it from one page in your Home Assistant sidebar. Only administrators see it.
+
+![The Device Sentinel dashboard, open on the Daily Brief tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Daily%20Brief.png)
+
+## Simple or Advanced
+
+Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple; the switch at the top changes the view. Detection and alerts are the same in both.
+
+## The Tabs
+
+- **Daily Brief:** today's [Problem List](The-Problem-List) and what happened, for any of the last fourteen days. Tick a problem to acknowledge it, or mute it from the button beside it.
+- **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)).
+- **Signal Trends:** in Advanced, which radio links are weaker than their own normal ([Signal Strength](Signal-Strength)).
+- **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)).
+- **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave or Wi-Fi, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server.
+- **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
+- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
+
+Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch.
+
+## A Device's Page
+
+Everything about one device, and the buttons to fix it.
+
+![A device's page on the dashboard](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Device%20Detail.png)
+
+- **Status and the bar:** whether it's reporting, frozen, unavailable or never reported. The bar is green while all is normal, yellow when the device is quieter than usual, red when frozen, and gray when unavailable or muted.
+- **Type, area and power:** "Not Set" means nobody has set it. Click it to set it. A battery type covers each device of the same model, so a low battery warning can name the battery to buy.
+- **Notes:** your own words about the device, such as when you installed it.
+- **Battery last replaced:** confirm, change or cancel a new battery Device Sentinel noticed.
+- **Mutes:** "Mute freeze", "Mute unavailable", "Mute battery", "Mute signal" and "Mute everything".
+- **After a restart:** how this model is read after Home Assistant restarts ([After a Restart](After-a-Restart)).
+- **Previous and Next:** step through the list you came from.
+
+"Open in Home Assistant" opens Home Assistant's own page for the device.
+
+## A Network's Page
+
+Click a network on the Networks tab to see how it's doing: its devices and their problems, which status sensors are switched off (with a button to turn each on), and its recent outages.
+
+**If it goes down at the same time each night,** as with a nightly backup or a scheduled router reboot, the page asks whether that's expected. Press "Yes, it is expected" and those outages are marked expected instead of alarming you. You still hear if one runs much longer than usual, happens at another time, or doesn't end. Press "Stop expecting this" to undo it.

@@ -17,7 +17,7 @@ Some batteries, such as the CR2032 coin cell, stay near full for most of their l
 
 The time left reads as a range, such as "reaches 15% in about 4 to 5 weeks". A battery holding its charge is never warned about.
 
-![A device's battery over three months](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Accelerating%20-%20Door%202nd%20Bedroom.png)
+![A door sensor's battery over 132 days: falling about 1.5 points a week, now under its 15% threshold, with about 5 to 7 weeks left](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Chart%20-%20Below%20Threshold.png)
 
 ## Know Which Battery to Buy
 

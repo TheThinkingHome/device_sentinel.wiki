@@ -1,5 +1,3 @@
-# Exclusions and Muting
-
 This screen keeps the noise out, so each alert you get is about something that matters. One rule to remember: excluding stops the watching, muting stops only the reporting.
 
 Find it under Settings, Devices & services, Device Sentinel, Configure, Exclusions and Muting.

@@ -1,5 +1,3 @@
-# Automation Events
-
 Let your automations fix a problem for you. Device Sentinel fires an event when a device breaks, when it recovers, and when a broker, bridge, Wi-Fi network or integration goes down. An automation can power-cycle a frozen sensor the moment it freezes, without checking sensor states each minute.
 
 The events follow the [Problem List](The-Problem-List): a device that drops off for a few seconds and comes straight back fires nothing, and a device with two problems fires one event carrying both.

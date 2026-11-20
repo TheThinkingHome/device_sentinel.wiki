@@ -1,5 +1,3 @@
-# Sending the Daily Brief by Email
-
 The Daily Brief reads best as an email: a formatted page you can scan in a minute. Device Sentinel doesn't send email itself. It hands the brief to Home Assistant's email service, called SMTP, so you set that up once and then pick it in Device Sentinel.
 
 ## Set Up Email in Home Assistant

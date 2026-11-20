@@ -1,5 +1,3 @@
-# Zigbee2MQTT
-
 Device Sentinel gets the most from Zigbee2MQTT, with nothing to set up. Your Zigbee devices are watched for going quiet, flat batteries and weak signal from the day you install.
 
 ## One Alert When the Coordinator Stops

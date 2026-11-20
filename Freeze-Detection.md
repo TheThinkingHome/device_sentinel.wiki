@@ -1,5 +1,3 @@
-# Freeze Detection
-
 A dead sensor doesn't always look dead. When its battery dies, Home Assistant often keeps showing the last thing it said: the back door stays "closed" and the freezer stays at its last temperature. Your alarm, your heating and your automations go on trusting a reading that stopped being true hours ago. Device Sentinel notices the silence and tells you.
 
 ## What You Need to Do

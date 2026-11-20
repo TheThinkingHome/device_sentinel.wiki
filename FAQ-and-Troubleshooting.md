@@ -1,5 +1,3 @@
-# FAQ and Troubleshooting
-
 Short answers to the questions people ask most. Each links to the page with more.
 
 ## Getting Started

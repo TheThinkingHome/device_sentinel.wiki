@@ -1,5 +1,3 @@
-# What Device Sentinel Can and Cannot Tell You
-
 A quiet dashboard should mean a healthy house. This page tells you what Device Sentinel catches and what needs another kind of check, so you know how far to trust it.
 
 ## What It Catches

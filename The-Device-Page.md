@@ -1,5 +1,3 @@
-# The Device Page
-
 Device Sentinel has its own page in Home Assistant, with the Maintenance Mode button and sensors you can put on your dashboards or use in automations. Open it from Settings, Devices & services, Device Sentinel.
 
 ![Device Sentinel's device page in Home Assistant](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Page%20Full.png)

@@ -1,5 +1,3 @@
-# ZHA
-
 Device Sentinel watches your ZHA devices with nothing to set up, and when your coordinator stops, it names the coordinator instead of sending an alert for each device behind it.
 
 ## One Alert When the Coordinator Stops

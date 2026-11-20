@@ -1,5 +1,3 @@
-# Signal Strength
-
 A device on a weak radio link fails now and then: a light that misses a command, a sensor that disappears for a few minutes. Device Sentinel shows you which links are weakening, so you can add a router or move a device before it fails for good.
 
 Find the settings under Settings, Devices & services, Device Sentinel, Configure, Signal Strength.

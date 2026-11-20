@@ -1,5 +1,3 @@
-# Screenshots
-
 See what Device Sentinel looks like before you install it. Each picture is from a real house.
 
 

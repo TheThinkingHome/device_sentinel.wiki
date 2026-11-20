@@ -1,5 +1,3 @@
-# The Problem List
-
 The Problem List is your house's to-do list of broken devices: each frozen sensor, flat battery and failing radio link, in one place. Work through it, and your house is healthy again.
 
 It is a standard Home Assistant to-do list, so you can read it in the sidebar's To-do lists, in the Companion app or on any dashboard. It also heads the Daily Brief tab on [the dashboard](The-Dashboard), where each name opens the device's page.

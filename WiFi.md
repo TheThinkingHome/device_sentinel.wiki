@@ -1,5 +1,3 @@
-# Wi-Fi
-
 When your Wi-Fi goes down, every plug, bulb and camera on it goes quiet at once. Without help you'd get thirty alerts and wonder which devices died. Device Sentinel tells you once that the Wi-Fi is down, then names any device that doesn't come back.
 
 Find the settings under Settings, Devices & services, Device Sentinel, Configure, WiFi.

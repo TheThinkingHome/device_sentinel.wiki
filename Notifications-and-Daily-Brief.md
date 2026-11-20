@@ -1,5 +1,3 @@
-# Notifications and Daily Brief
-
 This screen decides who hears about a problem, and when. Set it up so your phone interrupts you only when something needs you, and everything else waits for the morning.
 
 Find it under Settings, Devices & services, Device Sentinel, Configure, Notifications and Daily Brief.

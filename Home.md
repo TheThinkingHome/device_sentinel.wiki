@@ -1,5 +1,3 @@
-# Device Sentinel
-
 Device Sentinel tells you when a device in your house stops working, before an automation fails or the freezer thaws.
 
 Home Assistant can't tell a quiet sensor from a dead one. A door sensor with a flat battery keeps reading "closed". A leak sensor that dropped off the network looks just as calm as one that is fine. Device Sentinel learns how each of your devices normally behaves and tells you, once, when one goes silent, drops off, runs its battery down or loses its signal.

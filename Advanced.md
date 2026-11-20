@@ -1,5 +1,3 @@
-# Advanced
-
 Most houses never touch these settings. Read this page if Home Assistant runs on an SD card, or if you want the dashboard to open in a different view.
 
 Find them under Settings, Devices & services, Device Sentinel, Configure, Advanced.

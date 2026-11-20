@@ -1,5 +1,3 @@
-# The Dashboard
-
 The dashboard shows what is wrong in your house and lets you fix most of it from one page in your Home Assistant sidebar. Only administrators see it.
 
 ![The Device Sentinel dashboard, open on the Daily Brief tab](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Dashboard%20Daily%20Brief.png)

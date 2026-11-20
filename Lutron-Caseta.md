@@ -1,5 +1,3 @@
-# Lutron Caséta
-
 Lutron tells Home Assistant whether its hub is connected, and almost nothing about each light, shade or Pico remote. So Device Sentinel watches the hub, with nothing to set up, and a light nobody switches on is never called a fault.
 
 ## What You Get

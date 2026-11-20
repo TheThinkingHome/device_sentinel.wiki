@@ -1,5 +1,3 @@
-# After a Restart
-
 When Home Assistant restarts, some integrations show each device's last known values before the device has said anything. A dead sensor can look alive again. Device Sentinel keeps a list of those integrations and devices, so a restart never hides a dead device from you.
 
 ## What It Means for You

@@ -1,5 +1,3 @@
-# Maintenance Mode
-
 Press Maintenance Mode before you change a battery, re-pair a device or work on your hardware. It tells Device Sentinel the long silence was you, not a fault, so it doesn't learn to wait longer for that device next time.
 
 ## Use It

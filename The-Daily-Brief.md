@@ -1,5 +1,3 @@
-# The Daily Brief
-
 The Daily Brief answers two questions each morning: what is wrong, and what happened since yesterday. Read it over coffee and you know the state of your house without opening a dashboard.
 
 It arrives by email on your schedule ([Notifications and Daily Brief](Notifications-and-Daily-Brief)), and the dashboard's Daily Brief tab shows it for any of the last fourteen days.

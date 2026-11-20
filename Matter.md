@@ -1,5 +1,3 @@
-# Matter
-
 Device Sentinel watches your Matter devices with no setup, over Thread or Wi-Fi, and a light nobody uses is never called a fault.
 
 ## What You Get

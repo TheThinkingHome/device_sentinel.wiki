@@ -1,5 +1,3 @@
-# Low Battery
-
 A smoke alarm with a flat battery protects nobody, and a door sensor that dies at 2 AM leaves your alarm guessing. Device Sentinel tells you which batteries are low, which are about to be, and which battery to buy, with nothing to register.
 
 Find the settings under Settings, Devices & services, Device Sentinel, Configure, Low Battery.

@@ -1,5 +1,3 @@
-# Extended Diagnostics
-
 Own a hub or integration that Device Sentinel doesn't fully support yet? This screen lets you collect the readings that support is built from. Nobody working on Device Sentinel owns one of everything, so your house can make it better for everyone with the same hardware.
 
 Find it under Settings, Devices & services, Device Sentinel, Configure, Extended Diagnostics.

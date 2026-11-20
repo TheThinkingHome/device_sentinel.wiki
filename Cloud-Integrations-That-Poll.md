@@ -1,5 +1,3 @@
-# Cloud Integrations That Poll
-
 Some integrations never hear your devices directly. They ask the maker's cloud for news every few minutes, and all their devices update at the same moment. Alarm.com and Tado work this way. Device Sentinel recognises them on its own and tells you, once, when the cloud stops answering.
 
 ## What You'll See

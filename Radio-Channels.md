@@ -1,5 +1,3 @@
-# Radio Channels
-
 Zigbee, Thread and 2.4 GHz Wi-Fi share the same airwaves. When a Wi-Fi network sits on top of your Zigbee channel, the first sign is usually a few devices with weak links or short drop-outs. Device Sentinel shows where your networks overlap and names a clearer channel. You'll find it in the dashboard's Advanced view.
 
 ## What You'll See

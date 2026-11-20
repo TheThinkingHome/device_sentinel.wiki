@@ -1,5 +1,3 @@
-# Installation and Setup
-
 Installing takes a few minutes. The first two weeks are when Device Sentinel learns your house, and a little attention then means it only interrupts you when something really needs you.
 
 ## Install It

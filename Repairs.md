@@ -1,5 +1,3 @@
-# Repairs
-
 Device Sentinel uses Home Assistant's Repairs, under Settings, only when something is wrong with Device Sentinel itself. Problems with your devices go on [the Problem List](The-Problem-List).
 
 ![A Repair card after Device Sentinel repaired a damaged data file](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Repair%20Card%20Damaged%20Data%20File.png)

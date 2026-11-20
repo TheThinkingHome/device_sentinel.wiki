@@ -1,5 +1,3 @@
-# Z-Wave
-
 A Z-Wave device that dies keeps showing its last values in Home Assistant. Device Sentinel catches it, with no setup, and reports a device Z-Wave calls dead straight away.
 
 ## Turn On Two Sensors

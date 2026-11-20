@@ -8,7 +8,7 @@ To hear about it on your phone, set up an alert on [Notifications and Daily Brie
 
 ## What You'll See
 
-![A motion sensor that usually reports every 20 minutes, reported frozen after 64 minutes](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20Motion%20Bath%20-%20Frozen.png)
+![A door sensor that usually reports about once an hour, reported frozen after 2.4 hours](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Frozen.png)
 
 The device goes on the [Problem List](The-Problem-List) as "stopped reporting", and its page on the [dashboard](The-Dashboard) leads with the problem. The bar at the top fills while the device is quiet: green while all is normal, yellow when it is quieter than usual, red when it is frozen. When the device reports again, it leaves the list on its own.
 

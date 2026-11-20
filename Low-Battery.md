@@ -10,6 +10,10 @@ Find the settings under Settings, Devices & services, Device Sentinel, Configure
 
 Some batteries, such as the CR2032 coin cell, stay near full for most of their life and then fall to nothing in about a week. A threshold alone would miss that.
 
+Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT reads any voltage above 3.0 V as a full battery.
+
+![A door sensor's page: battery 100% on a coin cell at 3.005 V, last report at link quality 168, last seen at 1:30 PM](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Reporting.png)
+
 "Days Till Low Warning" (30 days by default) warns you when a falling battery is expected to reach your threshold within that many days. After four weeks of readings, a battery reads one of two ways:
 
 - **Falling faster each week:** it goes on the [Problem List](The-Problem-List) and to your phone, like a low battery.

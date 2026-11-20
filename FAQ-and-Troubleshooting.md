@@ -153,7 +153,7 @@ A low battery stays reported until it reads three points above your threshold, 1
 
 ### 24. A Device Keeps Dropping Out. How Do I Stop Hearing About It?
 
-Three drops in two hours make one "dropping out" item, not one per drop. The Unavailable mute on Freeze and Unavailable Detection silences it; the Signal mute does not. A device that keeps dropping out usually has a weak route to it rather than a dying radio, so check its signal and the router it connects through. See [Freeze Detection](Freeze-Detection).
+A device that drops out and comes back quickly twice within 12 hours is listed once, as having short drop-outs, not once per drop. It leaves the list after 12 hours with no drop. The Signal mute silences it; the Unavailable mute does not. A device that keeps dropping out usually has a weak route to it rather than a dying radio, so check its signal and the router it connects through. See [Signal Strength](Signal-Strength).
 
 ### 25. I Acknowledged a Problem. Why Is It Still on the List?
 
@@ -165,7 +165,7 @@ No. You get one row and one alert naming the coordinator and counting the device
 
 ### 27. All My MQTT Devices Went Down at the Same Second
 
-Your MQTT broker stopped or restarted. Device Sentinel reports the broker, not your seventy-four smart plugs. See [The Bridge and Broker Sensors](The-Bridge-and-Broker-Sensors).
+Your MQTT broker stopped or restarted. Device Sentinel reports the broker, not your seventy-four smart plugs. See [Bridge, Broker and Wi-Fi Sensors](The-Device-Page#bridge-broker-and-wi-fi-sensors).
 
 ### 28. Error: Notification Service Not Found
 
@@ -197,7 +197,7 @@ Its integration, or its make and model, is on the list of those that show cached
 
 ### 35. Signal Trends and Battery Trends Are Empty on My New Install. Is It Broken?
 
-No. A signal trend needs 21 days of readings from a device, and a battery forecast needs four weeks. Until then, each tab opens with a box saying the day its trends start. Signal Trends lists each device still learning, with the day its trend starts. A battery at or under your threshold, and a device with short drop-outs, are reported from the first day.
+No. A signal trend needs 21 days of readings from a device, and a battery forecast needs four weeks. Until then, each tab opens with a box saying the day its trends start. Signal Trends lists each device still learning, with the day its trend starts. A battery at or under your threshold is reported from the first day. Short drop-outs are reported once a device has a week of learned days.
 
 ### 36. A Firmware Update Card Lists Some of My Devices. Is That Right?
 

@@ -12,7 +12,11 @@ When you press "Permit join" in Zigbee2MQTT, a device that comes back while pair
 
 ## A Second Opinion
 
-Turn on Availability in Zigbee2MQTT's settings, and its own online or offline view shows beside Device Sentinel's. Zigbee2MQTT waits 10 minutes before calling a mains device offline, and 25 hours for a battery device, so Device Sentinel usually spots a dead sensor first. "Online" beside a frozen device isn't a contradiction; "offline" confirms it.
+Turn on Availability in Zigbee2MQTT's settings, under Settings, Availability, and its own online or offline view shows beside Device Sentinel's. Zigbee2MQTT waits 10 minutes before calling a mains device offline, and 25 hours for a battery device, so Device Sentinel usually spots a dead sensor first. "Online" beside a frozen device isn't a contradiction; "offline" confirms it.
+
+![Zigbee2MQTT's Availability settings: the switch to turn it on, 10 minutes for mains devices and 1500 minutes for battery devices](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Z2M%20Availability%20Settings.png)
+
+The 25 hours start again each time Zigbee2MQTT restarts. A battery sensor that dies a few hours before a nightly restart stays "online" until 25 hours after that restart, or until the next restart after its own 25 hours, so it can show online for up to two days. Leave both timeouts at their defaults: a battery remote that is quiet for hours is healthy, and a shorter limit would mark it offline and back again.
 
 ![Zigbee2MQTT at 5:29 PM with the door open: battery 100%, last seen 3 hours ago, still online](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Zigbee2MQTT%20-%20Door%20Laundry%20Still%20Online.png)
 

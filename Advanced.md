@@ -15,7 +15,7 @@ On a mini PC with an SSD, keep the defaults.
 
 - **"Dashboard: Simple or Advanced":** which view the dashboard opens in. Simple shows what is broken and what to do; Advanced adds trends, charts and setup.
 - **"Repeat Offender Threshold":** how many unexplained failures in a week put a device under Repeat Offenders in the [Daily Brief](The-Daily-Brief) (2 by default).
-- **"How Much History to Keep":** how far back each device's daily record goes, from 30 to 360 days (90 by default). Lowering it takes effect at midnight, so you can undo a mistake.
+- **"How Much History to Keep":** how far back each device's daily record goes, from 30 to 360 days (180 by default). Lowering it takes effect at midnight, so you can undo a mistake.
 - **"Maintenance Window in Minutes":** how long [Maintenance Mode](Maintenance-Mode) lasts once pressed (10 by default).
 - **"Integrations That Report Cached Values":** which integrations show old values after a restart. [After a Restart](After-a-Restart) explains it.
 

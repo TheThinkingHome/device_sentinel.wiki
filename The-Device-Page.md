@@ -20,7 +20,7 @@ These show whether the things your devices depend on are running:
 
 - **Bridge: Zigbee2MQTT:** "running", "binding" while pairing is open, "down" or "unknown".
 - **Bridge: ZHA:** "running", "down" or "unknown".
-- **Bridge: WiFi:** "running", or "down" during a Wi-Fi outage, once you set up [Wi-Fi](WiFi) watching.
+- **Bridge: Wi-Fi:** "running", or "down" during a Wi-Fi outage, once you set up [Wi-Fi](WiFi) watching.
 - **Broker: MQTT:** "running", "down" or "unknown".
 
 "Unknown" usually means nothing has been heard yet, just after a restart.

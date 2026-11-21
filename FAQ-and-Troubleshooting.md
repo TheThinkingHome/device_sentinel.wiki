@@ -91,7 +91,7 @@ A day when a device's radio link was weaker than its own normal by more than you
 
 ### 10. What Is the Difference Between a Low and a Falling Battery?
 
-Low is at or under your threshold today, 15% by default. Falling will reach your threshold within Days Till Low Warning, 30 days by default. A battery falling faster and faster is reported; one falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends. See [Low Battery](Low-Battery).
+Low is at or under its battery type's threshold today: 10% for alkaline, 20% for lithium, other and rechargeable by default. Falling will reach your threshold within Days Till Low Warning, 30 days by default. A battery falling faster and faster is reported; one falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends. See [Low Battery](Low-Battery).
 
 ### 11. Where Does a Device's Battery Type Come From?
 
@@ -103,7 +103,7 @@ Yes. After you add or change a battery type, a "Send to Battery Notes" button op
 
 ### 13. Why Does a Nearly Full Battery Show No Forecast?
 
-A battery is judged for falling only once it reads at or under three times your low threshold, 45% at the default of 15%, and has been heard on at least 28 of the last 42 days. Above that, its page and Battery Trends show the level and the weekly averages only. See [Low Battery](Low-Battery).
+A battery is judged for falling only once it reads at or under three times its low threshold, 60% for a lithium cell at the default of 20%, and has been heard on at least 28 of the last 42 days. Above that, its page and Battery Trends show the level and the weekly averages only. See [Low Battery](Low-Battery).
 
 ### 14. Why Is an ESPHome Device or a Matter Light Never Reported Frozen?
 
@@ -149,7 +149,7 @@ The sensor is switched off at install; turn it on from the integration's entitie
 
 ### 23. My Battery Is Above the Threshold but Still Reported Low
 
-A low battery stays reported until it reads three points above your threshold, 18% at the default of 15%. A cell hovering at the line doesn't alert you each time it wobbles.
+A low battery stays reported until it reads three points above its threshold, 23% at the default of 20%. A cell hovering at the line doesn't alert you each time it wobbles.
 
 ### 24. A Device Keeps Dropping Out. How Do I Stop Hearing About It?
 

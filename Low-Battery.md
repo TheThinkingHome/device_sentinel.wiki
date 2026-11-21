@@ -4,7 +4,13 @@ Find the settings under Settings, Devices & services, Device Sentinel, Configure
 
 ## Choose When a Battery Counts as Low
 
-"Low Battery Threshold" (15% by default) reports any battery at or below it. Many batteries sit between 15% and 20% for a long time, so set it higher only if you'd rather hear early.
+Each kind of battery has its own threshold. A battery at or below it is reported low:
+
+- **"Alkaline Batteries" (10% by default):** AA, AAA and other alkaline cells. An alkaline cell at 10% still has weeks of use.
+- **"Lithium and Other Batteries" (20% by default):** coin cells, lithium AA and AAA, other batteries, and any battery whose type isn't set. A lithium cell holds near full and then falls fast. A coin cell that reports its voltage is also reported low at about 2.9 V, whatever its percentage says.
+- **"Rechargeable Batteries" (20% by default):** built-in rechargeable packs and NiMH cells.
+
+The type comes from Battery Notes' library or from what you set on the device's page. Set a battery's type, and it's judged by the right threshold.
 
 ## Hear Before a Battery Runs Low
 
@@ -19,7 +25,7 @@ Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT rea
 - **Falling faster each week:** it goes on the [Problem List](The-Problem-List) and to your phone, like a low battery.
 - **Falling steadily:** it is listed under Batteries to Watch in the Daily Brief and on Battery Trends, with no alert.
 
-The time left reads as a range, such as "reaches 15% in about 4 to 5 weeks". A battery holding its charge is never warned about.
+The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks". A battery holding its charge is never warned about.
 
 ![A door sensor's battery over 132 days: falling about 1.5 points a week, now under its 15% threshold, with about 5 to 7 weeks left](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Chart%20-%20Below%20Threshold.png)
 

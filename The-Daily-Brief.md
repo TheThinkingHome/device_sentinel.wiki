@@ -16,6 +16,14 @@ It arrives by email on your schedule ([Notifications and Daily Brief](Notificati
 
 **Last 24 Hours.** Each event, newest first, timed to the second. On the dashboard this is called What Happened.
 
+## Send It Now
+
+Send Brief, in the ⋮ menu at the top of [the dashboard](The-Dashboard), sends the brief at once to the targets in "Send the Full Brief To" ([Notifications and Daily Brief](Notifications-and-Daily-Brief)). It covers the last 24 hours, and its title says when it was sent: "Device Sentinel Daily Brief, Last 24 Hours (22 Nov 2026, 14:20)". The time follows the format in your Home Assistant profile, 24-hour or 12-hour.
+
+- **It goes in Quiet Hours too,** because you asked for it.
+- **The morning brief still comes** at its usual time.
+- **Greyed out?** No Daily Brief target is set yet. A phone can't take the brief, so pick an email or another notify service.
+
 ## What It Leaves Out
 
 - **Muted devices**, for what they're muted for ([Exclusions and Muting](Exclusions-and-Muting)).

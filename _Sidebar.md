@@ -24,6 +24,7 @@
 - [Z-Wave](Z-Wave)
 - [Matter](Matter)
 - [Lutron Caséta](Lutron-Caseta)
+- [Lightwave](Lightwave)
 - [Cloud Integrations That Poll](Cloud-Integrations-That-Poll)
 
 **Day to Day**

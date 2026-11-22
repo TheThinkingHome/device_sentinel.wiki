@@ -18,7 +18,7 @@ Your server needs a Wi-Fi adapter connected to a network. Turned on is not enoug
 
    ![The Wi-Fi row, marked](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%202%20Open%20Wi-Fi.png)
 
-3. Press Search networks, choose the network you are using for your IoT devices and enter its password.
+3. Press Search networks, choose one of your networks and enter its password. It doesn't have to be the one your devices use: Device Sentinel watches the network you choose in step 5.
 
    ![Search networks, marked, with the networks it found](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%203%20Search%20Networks.png)
 
@@ -29,6 +29,8 @@ Your server needs a Wi-Fi adapter connected to a network. Turned on is not enoug
 5. Then choose your network in Device Sentinel's settings, under Wi-Fi.
 
    ![The network chosen under Your IoT Wi-Fi Networks, and Submit, marked](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%205%20Choose%20the%20Network%20in%20Device%20Sentinel.png)
+
+If your networks are kept apart, for example on VLANs, join one you're happy for Home Assistant to be on.
 
 In Device Sentinel's Wi-Fi settings:
 

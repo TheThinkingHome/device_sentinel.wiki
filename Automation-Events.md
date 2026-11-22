@@ -1,4 +1,4 @@
-Let your automations fix a problem for you. Device Sentinel fires an event when a device breaks, when it recovers, and when a broker, bridge, Wi-Fi network or integration goes down. An automation can power-cycle a frozen sensor the moment it freezes, without checking sensor states each minute.
+Let your automations fix a problem for you. Device Sentinel fires an event when a device breaks, when it recovers, when a broker, bridge, Wi-Fi network or integration goes down, and when a Daily Brief is sent. An automation can power-cycle a frozen sensor the moment it freezes, without checking sensor states each minute.
 
 The events follow the [Problem List](The-Problem-List): a device that drops off for a few seconds and comes straight back fires nothing, and a device with two problems fires one event carrying both.
 
@@ -38,9 +38,22 @@ Fires when a problem leaves the list because the device is no longer watched: ex
 
 One event for a broker, bridge, [Wi-Fi](WiFi) network or integration going down, instead of seventy device faults, and one when it comes back. Both carry `kind` (`broker`, `bridge`, `wifi` or `integration`), `name`, `since` and `devices` (how many sit behind it). The restored event adds `for_seconds`.
 
+## Daily Brief Event
+
+### `device_sentinel_brief_sent`
+
+Fires each time a [Daily Brief](The-Daily-Brief) is sent, on its schedule or from Send Brief on the dashboard. It never carries the brief's text.
+
+| Field | What it is |
+|---|---|
+| `on_demand` | True if someone pressed Send Brief. |
+| `from`, `to` | The hours the brief covers. |
+| `targets` | How many targets it was sent to. |
+| `sent` | How many took it. |
+
 ## When Nothing Fires
 
-- **Right after a restart.** A problem still true once the house has finished reporting is announced then, once.
+- **Right after a restart.** A problem still true once the house has finished reporting is announced then, once. A brief sent still fires its event.
 - **Device faults during an outage.** The outage events stand for them.
 - **Quiet Hours don't apply.** They silence your phone, not your automations.
 

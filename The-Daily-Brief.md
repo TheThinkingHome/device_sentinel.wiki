@@ -4,6 +4,8 @@ It arrives by email on your schedule ([Notifications and Daily Brief](Notificati
 
 ![The Daily Brief tab: today's Problem List, worst first, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
+Times and dates follow the choices in the Home Assistant owner's profile, under Localization: a 12-hour or 24-hour clock, and the day before or after the month. The brief, the pushes and the Problem List go to everyone, so they follow the owner. The dashboard follows whoever is looking at it.
+
 ## What It Tells You
 
 **In Short.** A few plain sentences at the top. First, anything that happened to the house itself, such as a restart or a network outage, because that explains the rest. If the Zigbee bridge went down, you won't mistake the fifty devices behind it for fifty dead sensors. Then the day's events in order, and what still needs attention.
@@ -18,7 +20,7 @@ It arrives by email on your schedule ([Notifications and Daily Brief](Notificati
 
 ## Send It Now
 
-Send Brief, in the ⋮ menu at the top of [the dashboard](The-Dashboard), sends the brief at once to the targets in "Send the Full Brief To" ([Notifications and Daily Brief](Notifications-and-Daily-Brief)). It covers the last 24 hours, and its title says when it was sent: "Device Sentinel Daily Brief, Last 24 Hours (22 Nov 2026, 14:20)". The time follows the format in your Home Assistant profile, 24-hour or 12-hour.
+Send Brief, in the ⋮ menu at the top of [the dashboard](The-Dashboard), sends the brief at once to the targets in "Send the Full Brief To" ([Notifications and Daily Brief](Notifications-and-Daily-Brief)). It covers the last 24 hours, and its title says when it was sent: "Device Sentinel Daily Brief, Last 24 Hours (22 Nov 2026, 14:20)".
 
 - **It goes in Quiet Hours too,** because you asked for it.
 - **The morning brief still comes** at its usual time.

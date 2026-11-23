@@ -32,7 +32,7 @@ Quick answers to setup questions, and to things that look wrong but usually aren
 
 20. [I Muted a Device by Accident. Does It Start Over?](#20-i-muted-a-device-by-accident-does-it-start-over)
 21. [What Does "Never Reported" Mean?](#21-what-does-never-reported-mean)
-22. [Why Isn't a Dead Device in the "Device: Frozen" Sensor?](#22-why-isnt-a-dead-device-in-the-device-frozen-sensor)
+22. [Why Isn't a Dead Device in the "Device: frozen" Sensor?](#22-why-isnt-a-dead-device-in-the-device-frozen-sensor)
 23. [My Battery Is Above the Threshold but Still Reported Low](#23-my-battery-is-above-the-threshold-but-still-reported-low)
 24. [A Device Keeps Dropping Out. How Do I Stop Hearing About It?](#24-a-device-keeps-dropping-out-how-do-i-stop-hearing-about-it)
 25. [I Acknowledged a Problem. Why Is It Still on the List?](#25-i-acknowledged-a-problem-why-is-it-still-on-the-list)
@@ -143,7 +143,7 @@ No. Muting stops the reporting, not the learning. Unmute it and Device Sentinel 
 
 Device Sentinel has not heard from the device in the 48 hours since it first saw it: usually a dead battery, no power, or a leftover entry for a device that is gone. If the Recommendations tab lists it under Last Seen Sensor Switched Off, turn that sensor on.
 
-### 22. Why Isn't a Dead Device in the "Device: Frozen" Sensor?
+### 22. Why Isn't a Dead Device in the "Device: frozen" Sensor?
 
 The sensor is switched off at install; turn it on from the integration's entities in Home Assistant. Otherwise, the device is still in its first seven days, it is unavailable rather than frozen, or it is judged by its connection or its hub (see [above](#14-why-is-an-esphome-device-or-a-matter-light-never-reported-frozen)).
 

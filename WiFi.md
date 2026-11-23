@@ -54,9 +54,15 @@ Plugged in, it appears beside any built-in adapter under its own name. Device Se
 
 ## A Router Integration Helps
 
-With UniFi or TP-Link in Home Assistant, Device Sentinel also matches your devices to the router's list of clients, so devices that dropped just before the outage are counted in it too. Without a Wi-Fi adapter, as on most Docker installs, the router alone can still catch an outage.
+With a router integration in Home Assistant, Device Sentinel also matches your devices to the router's list of clients, so devices that dropped just before the outage are counted in it too. Without a Wi-Fi adapter, as on most Docker installs, the router alone can still catch an outage. UniFi, TP-Link Omada and the TP-Link Router integration are known to work.
 
-For UniFi, turn on "Track network clients", turn off "Include wired network clients", and tick the networks your devices use.
+### Set Up Your Router Integration
+
+Device Sentinel can only match a device whose tracker is switched on.
+
+- **UniFi:** turn on "Track network clients", turn off "Include wired network clients", and tick the networks your devices use.
+- **TP-Link Omada:** Omada tracks Wi-Fi clients only, and creates each one's tracker switched off. Go to Settings, Devices & services, Entities, show the disabled entities, and search for your Omada trackers. Switch on the ones for the Wi-Fi devices you want watched: plugs, cameras, thermostats. Phones and laptops don't need one. Omada checks its clients every 5 minutes, so an outage it sees can take that long to show.
+- **TP-Link Router:** switch on the trackers for your Wi-Fi devices if any are off. Device Sentinel leaves out the clients the router reports as wired.
 
 If you switch several Wi-Fi bulbs off at the wall, they can look like an outage to the router. [Mute](Exclusions-and-Muting) those bulbs for unavailable.
 

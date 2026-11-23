@@ -6,6 +6,8 @@ The dashboard shows what is wrong in your house and lets you fix most of it from
 
 Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple; the switch at the top changes the view. Detection and alerts are the same in both.
 
+Times and dates follow your own Home Assistant profile, under Localization: a 12-hour or 24-hour clock, the day before or after the month, and your time zone or the server's.
+
 ## The Tabs
 
 - **Daily Brief:** today's [Problem List](The-Problem-List) and what happened, for any of the last fourteen days. Tick a problem to acknowledge it, or mute it from the button beside it.

@@ -12,7 +12,7 @@ Simple shows what is broken and what to do about it. Advanced adds trends, chart
 - **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)).
 - **Signal Trends:** in Advanced, which radio links are weaker than their own normal ([Signal Strength](Signal-Strength)).
 - **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)).
-- **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server.
+- **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
 - **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
 

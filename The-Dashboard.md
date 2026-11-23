@@ -18,14 +18,15 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
 - **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
 
-Click any device or integration name to open its page. The buttons at the top are Refresh, the ⋮ menu, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch.
+Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
 
 ## The ⋮ Menu
 
 - **Send Brief:** sends [the Daily Brief](The-Daily-Brief#send-it-now) at once, covering the last 24 hours. It is greyed out until a Daily Brief target is set, and says so.
 - **Regenerate Reports:** checks each device and rewrites the reports at once, instead of waiting for the next update.
+- **Settings:** opens Device Sentinel's page in Home Assistant, where Configure opens the settings.
 
-A note beside the menu says what happened, such as "Sent to 2 targets." or "Reports regenerated."
+A note beside Print says what happened, such as "Sent to 2 targets." or "Reports regenerated."
 
 ## A Device's Page
 

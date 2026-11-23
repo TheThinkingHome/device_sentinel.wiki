@@ -122,7 +122,7 @@ Device Sentinel keeps routine activity in memory and writes its files once per S
 
 ### 17. Why Is My "Watched" Count Lower Than My Device Count?
 
-Device Sentinel sets aside what isn't hardware, such as service integrations, add-ons and disabled devices, plus second listings of hardware already watched and anything you excluded. The Devices tab's Excluded chip lists what you excluded, and its Set aside chip, in Advanced, gives the reason for the rest.
+Device Sentinel sets aside what isn't hardware, such as service integrations, add-ons and disabled devices, plus second listings of hardware already watched, the entries a router such as TP-Link Omada makes for each Wi-Fi client, and anything you excluded. The Devices tab's Excluded chip lists what you excluded, and its Set aside chip, in Advanced, gives the reason for the rest.
 
 ### 18. Why Is My "Learned" Count So Low?
 

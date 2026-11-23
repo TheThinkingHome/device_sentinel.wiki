@@ -8,6 +8,8 @@ Ticking hardware under "Hardware to Study" adds its readings to your diagnostics
 
 The list shows only hardware found on your system. "Problem Sensors and Polling" appears on every system.
 
+"Hub: Aqara" appears where an Aqara hub shares its devices through Matter or HomeKit Device. It records when each Aqara device turns unavailable or comes back, when several report at the same moment, and how long since each last reported. That shows whether Home Assistant can tell when a sensor behind the hub has died.
+
 ## How to Send Your Data
 
 1. **Tick the hardware** you'd like supported.

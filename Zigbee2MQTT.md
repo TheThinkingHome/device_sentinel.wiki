@@ -10,6 +10,8 @@ If your coordinator crashes or loses power, you get one line naming it and count
 
 When you press "Permit join" in Zigbee2MQTT, a device that comes back while pairing is open is treated as your fix. The long gap doesn't teach Device Sentinel to wait longer for that device. For a fix Zigbee2MQTT can't see, such as a battery swap, use [Maintenance Mode](Maintenance-Mode).
 
+Pairing ends when the time you chose in Zigbee2MQTT runs out, even if Zigbee2MQTT's closing message never reaches Home Assistant.
+
 ## A Second Opinion
 
 Turn on Availability in Zigbee2MQTT's settings, under Settings, Availability, and its own online or offline view shows beside Device Sentinel's. Zigbee2MQTT waits 10 minutes before calling a mains device offline, and 25 hours for a battery device, so Device Sentinel usually spots a dead sensor first. "Online" beside a frozen device isn't a contradiction; "offline" confirms it.
@@ -20,4 +22,18 @@ The 25 hours start again each time Zigbee2MQTT restarts. A battery sensor that d
 
 ![Zigbee2MQTT at 5:29 PM with the door open: battery 100%, last seen 3 hours ago, still online](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Zigbee2MQTT%20-%20Door%20Laundry%20Still%20Online.png)
 
-Device Sentinel reads one Zigbee2MQTT instance.
+## More Than One Bridge
+
+If you run two or more Zigbee2MQTT bridges, each with its own coordinator, Device Sentinel finds them all with nothing to set up. Each bridge gets:
+
+- its own Bridge sensor, named after its MQTT base topic, such as "Bridge: zigbee2mqtt-garage"
+- its own card on the Networks tab, such as "Zigbee2MQTT: zigbee2mqtt-garage", counting the devices behind it
+- its own outages and its own pairing window, so pairing on one bridge never hides a fault on the other
+
+A device belongs to the bridge it sits under in Home Assistant, or to the bridge whose device list holds its address. A device that two bridges both claim is given to neither.
+
+Device Sentinel finds a bridge's base topic up to four levels deep, such as `zigbee2mqtt-upstairs` or `home/upstairs/zigbee2mqtt`, and follows a bridge that is renamed or moved to a new topic. A bridge on a deeper topic gets no sensor or card of its own.
+
+A house with one bridge on `zigbee2mqtt` sees no change. `sensor.device_sentinel_bridge_zigbee2mqtt` keeps its name and your automations, and past outages stay where they were.
+
+Support for several bridges was contributed by Reifircax.

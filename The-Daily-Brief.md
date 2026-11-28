@@ -2,7 +2,7 @@ The Daily Brief answers two questions each morning: what is wrong, and what happ
 
 It arrives by email on your schedule ([Notifications and Daily Brief](Notifications-and-Daily-Brief)), and the dashboard's Daily Brief tab shows it for any of the last fourteen days.
 
-![The Daily Brief tab: today's Problem List, worst first, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
+![The Daily Brief tab: today's Problem List, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
 Times and dates follow the choices in the Home Assistant owner's profile, under Localization: a 12-hour or 24-hour clock, and the day before or after the month. The brief, the pushes and the Problem List go to everyone, so they follow the owner. The dashboard follows whoever is looking at it.
 
@@ -10,7 +10,7 @@ Times and dates follow the choices in the Home Assistant owner's profile, under 
 
 **In Short.** A few plain sentences at the top. First, anything that happened to the house itself, such as a restart or a network outage, because that explains the rest. If the Zigbee bridge went down, you won't mistake the fifty devices behind it for fifty dead sensors. Then the day's events in order, and what still needs attention.
 
-**Now.** A table of what needs your attention, worst first. A battery problem names the battery to buy, such as "4× AA".
+**Now.** A table of what needs your attention, by device name. Press Worst first to sort it by how serious each problem is. A battery problem names the battery to buy, such as "4× AA".
 
 **Repeat Offenders.** Devices that keep failing for no clear reason, with the other devices that failed at the same moment. Failures that arrive together usually share a cause. "Repeat Offender Threshold" on the [Advanced](Advanced) screen sets how many failures in a week earn a place here.
 

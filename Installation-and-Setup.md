@@ -50,4 +50,12 @@ Home Assistant OS and Supervised already allow enough time.
 
 ## Remove Device Sentinel
 
-Go to Settings, Devices & services, Device Sentinel, open the three-dot menu and choose Delete. Then remove it in HACS. Device Sentinel deletes everything it wrote.
+Go to Settings, Devices & services, Device Sentinel, open the three-dot menu and choose Delete. Then remove it in HACS. Device Sentinel deletes everything it wrote, unless you keep your settings as below.
+
+To stop Device Sentinel for a while, choose Disable in the same menu instead. It keeps everything, history included, and picks up where it left off when you enable it again.
+
+### Keep Your Settings for a Reinstall
+
+To delete Device Sentinel and add it again later without setting it up from scratch, turn on Keep Settings After Removal at the end of the Advanced settings, save, and then delete it. When you add it again on the same Home Assistant, your settings come back, and so do your answers on device pages, such as battery types, device types and notes. History and reports are still deleted, so Device Sentinel learns your devices again. Areas, names and labels belong to Home Assistant, so a change you made to them in the meantime stays.
+
+The switch comes back on with your settings. Turn it off before deleting when you want a clean start.

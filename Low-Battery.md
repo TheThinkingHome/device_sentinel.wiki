@@ -7,16 +7,16 @@ Find the settings under Settings, Devices & services, Device Sentinel, Configure
 Each kind of battery has its own threshold. A battery at or below it is reported low:
 
 - **"Alkaline Batteries" (10% by default):** AA, AAA and other alkaline cells. An alkaline cell at 10% still has weeks of use.
-- **"Lithium and Other Batteries" (20% by default):** coin cells, lithium AA and AAA, other batteries, and any battery whose type isn't set. A lithium cell holds near full and then falls fast.
-- **"Rechargeable Batteries" (20% by default):** built-in rechargeable packs, LIR coin cells, 18650 cells, LiFePO4 and NiMH cells.
+- **"Lithium and Other Batteries" (20% by default):** 3 V lithium cells such as the CR2032, lithium AA and AAA, other batteries, and any battery whose type isn't set. A lithium cell holds near full and then falls fast.
+- **"Rechargeable Batteries" (20% by default):** built-in rechargeable packs, LIR cells, 18650 cells, LiFePO4 and NiMH cells.
 
 The type comes from Battery Notes' library or from what you set on the device's page. Set a battery's type, and it's judged by the right threshold.
 
 A low battery whose voltage is also under 2.9 V shows both, for example "battery 9%, 2.4 V".
 
-## When a Coin Cell's Voltage Is Falling
+## When a 3 V Lithium Cell's Voltage Is Falling
 
-For most of its life, a coin cell can deliver a steady 3.0 V, then drops quickly, and Energizer says it is fully discharged at 2.0 V. When a coin cell's voltage falls below 2.9 V, it is near its end, whatever its percentage shows. So a device on one coin cell that reports its voltage is listed as voltage falling when its resting voltage is under 2.9 V, and it clears above 2.95 V. The Problem List says, for example, "battery voltage is falling, 2.6 V (new 3.0, spent 2.0)", and the Daily Brief tells you to replace it regardless of its percentage. It isn't sent to your phone. It counts on the "Battery: falling" sensor, not "Battery: low".
+For most of its life, a 3 V lithium cell can deliver a steady 3.0 V, then drops quickly, and Energizer says it is fully discharged at 2.0 V. When its voltage falls below 2.9 V, it is near its end, whatever its percentage shows. So a device on one 3 V lithium cell that reports its voltage is listed as voltage falling when its resting voltage is under 2.9 V, and it clears above 2.95 V. The Problem List says, for example, "battery voltage is falling, 2.6 V (new 3.0, spent 2.0)", and the Daily Brief tells you to replace it regardless of its percentage. It isn't sent to your phone. It counts on the "Battery: falling" sensor, not "Battery: low".
 
 The resting voltage is the highest the device reported today or yesterday, so a dip while it transmits doesn't count. Many Zigbee devices report their voltage in tenths of a volt, so "2.9 V" can mean anything up to 2.99 V. A device that has reported only tenths over its last few days is listed at 2.8 V or under, and its page says so.
 
@@ -26,7 +26,7 @@ An EcoFlow power station's battery is its charge, which you use and refill, so D
 
 ## Batteries in the Cold
 
-A battery's voltage drops in the cold and comes back when it warms up. Below 10 °C (50 °F), when the device reports its own temperature, Device Sentinel corrects the voltage to what it would read at 20 °C: 5.5 mV a degree for a coin cell, and 3 mV a degree for each AA or AAA cell. A coin cell is judged by the corrected voltage, so a healthy cell outdoors isn't listed on a frozen night, and one near its end still is.
+A battery's voltage drops in the cold and comes back when it warms up. Below 10 °C (50 °F), when the device reports its own temperature, Device Sentinel corrects the voltage to what it would read at 20 °C: 5.5 mV a degree for a 3 V lithium cell, and 3 mV a degree for each AA or AAA cell. A 3 V lithium cell is judged by the corrected voltage, so a healthy cell outdoors isn't listed on a frozen night, and one near its end still is.
 
 The device's page shows both, for example "Resting voltage 2.844 V (2.965 V corrected for −2 °C)", in your Home Assistant temperature unit. An AA or AAA battery is still judged by its percentage, so its corrected voltage is only shown, and only when you've set how many cells it takes.
 
@@ -34,11 +34,11 @@ The device's page shows both, for example "Resting voltage 2.844 V (2.965 V corr
 
 Trends and forecasts read each day's highest level, so a battery that sags in the night cold or under load is judged by what it recovers to.
 
-Some batteries, such as the CR2032 coin cell, stay near full for most of their life and then fall to nothing in about a week. A threshold alone would miss that.
+Some batteries, such as the CR2032, stay near full for most of their life and then fall to nothing in about a week. A threshold alone would miss that.
 
 Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT reads any voltage above 3.0 V as a full battery.
 
-![A door sensor's page: battery 100% on a coin cell at 3.005 V, last report at link quality 168, last seen at 1:30 PM](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Reporting.png)
+![A door sensor's page: battery 100% on a 3 V lithium cell at 3.005 V, last report at link quality 168, last seen at 1:30 PM](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Reporting.png)
 
 "Days Till Low Warning" (30 days by default) warns you when a battery is expected to reach your threshold within that many days. Once a battery reads at or under three times its threshold (30% for alkaline, 60% for lithium and rechargeable at the defaults) and has four weeks of readings, it reads one of two ways:
 
@@ -59,7 +59,9 @@ When a battery's level jumps up, Device Sentinel knows you changed it and starts
 
 ## Where You See It
 
-Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery below its threshold, accelerating, or with its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. The rest are under Other Cells at the bottom: press Show to open it. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
+Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery below its threshold, accelerating, or with its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. The rest are under Other Cells at the bottom: press Show to open it. A cell there above three times its threshold reads, for example, "above 60%", since forecasts start below that.
+
+For a low battery, TIME LEFT says what to expect: "empty" at 0%, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device that is unavailable shows nothing there. Each cell that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
 
 ## Mute a Battery
 

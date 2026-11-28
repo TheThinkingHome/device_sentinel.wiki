@@ -13,7 +13,7 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Daily Brief:** today's [Problem List](The-Problem-List) and what happened, for any of the last fourteen days. Tick a problem to acknowledge it, or mute it from the button beside it.
 - **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)).
 - **Signal Trends:** in Advanced, which radio links are weaker than their own normal ([Signal Strength](Signal-Strength)).
-- **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)).
+- **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)). Integrations that only offer services, with no devices, are gathered under "Integrations with nothing to watch": press Show to see them.
 - **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
 - **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.

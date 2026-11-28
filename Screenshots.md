@@ -5,7 +5,7 @@ See what Device Sentinel looks like before you install it. Each picture is from 
 
 The Daily Brief tab: what is wrong, and what happened.
 
-![The Daily Brief tab: today's Problem List, worst first, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
+![The Daily Brief tab: today's Problem List, with Repeat Offenders and what happened since midnight](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Daily%20Brief.png)
 
 Battery Trends: low batteries, falling batteries and the time each has left.
 

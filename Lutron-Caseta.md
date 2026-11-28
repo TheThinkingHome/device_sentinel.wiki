@@ -10,4 +10,6 @@ Each device's page says "Judged by its hub".
 
 ## What It Can't Tell You
 
-A single light, switch or Pico that loses power while the hub stays up can't be seen, because Lutron doesn't report it.
+A single light, switch or plug that loses power while the hub stays up can't be seen. The hub itself doesn't know: a dimmer with its power cut goes on taking commands, Home Assistant shows the light following them, and the Lutron app shows each change as done. Nothing reaches Home Assistant, so Device Sentinel has nothing to read.
+
+A Pico that stops working isn't seen either. It shows only when someone presses it.

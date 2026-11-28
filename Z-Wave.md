@@ -11,7 +11,7 @@ Z-Wave only finds a device dead when something tries to reach it. A device nobod
 
 ## Your Controller
 
-Your Z-Wave stick shows on its own page with its status, such as "Ready" or "Jammed". If it is a stick plugged into your Home Assistant machine, set its power to "USB Direct to Server" with the pencil on its page, so you're never asked about its battery.
+Your Z-Wave stick shows on its own page with its status, such as "Running" or "Jammed". If it is a stick plugged into your Home Assistant machine, set its power to "USB Direct to Server" with the pencil on its page, so you're never asked about its battery.
 
 An 800 series stick has radio noise sensors. Turn them on, and the Z-Wave network's page (Advanced view) shows the noise on each channel. If one stays well above its usual level for three days, a card suggests moving the stick away from USB 3 ports, Wi-Fi routers and power supplies, often with a short USB extension cable.
 

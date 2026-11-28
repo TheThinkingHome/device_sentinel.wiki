@@ -8,7 +8,15 @@ There's no single number for a healthy signal. A sensor two rooms from the coord
 
 It needs 21 days of readings to learn a device's normal. Until then the device is listed under Still Learning on the dashboard's Signal Trends tab, with the day its trend starts.
 
+## Normal and Normal Low
+
+On Signal Trends, NORMAL is the device's typical reading over the weeks before this one, and CHANGE is how far this week has moved from it. NORMAL LOW is the low end of its usual days. A day that falls well below it is a bad day, and the BAD-DAY LINE column shows where that starts. The device's chart draws the red bad-day line only once it has had a bad day.
+
 ![A device's radio link against its own normal](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Signal%20Failing%20-%20Temperature%20Living%20Room.png)
+
+## After a Re-Pair or a Channel Change
+
+A device's readings before a re-pair, or before your Zigbee network moved to another channel, don't say what its link is like today. So Device Sentinel compares its signal from that day. The device's chart keeps the old days, with a dashed line where the comparison starts again, and its page says why: "when it was re-paired" or "when its Zigbee network moved to channel 20". Bad days are marked again after 4 days. The device is listed under Still Learning, with the day it started again, until it has 21 days of new readings.
 
 ## What You'll Hear About
 

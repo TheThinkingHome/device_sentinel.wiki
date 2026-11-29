@@ -8,8 +8,6 @@ Times and dates follow the choices in the Home Assistant owner's profile, under 
 
 ## What It Tells You
 
-**In Short.** A few plain sentences at the top. First, anything that happened to the house itself, such as a restart or a network outage, because that explains the rest. If the Zigbee bridge went down, you won't mistake the fifty devices behind it for fifty dead sensors. Then the day's events in order, and what still needs attention.
-
 **Now.** A table of what needs your attention, by device name. Press Worst first to sort it by how serious each problem is. A battery problem names the battery to buy, such as "4× AA".
 
 **Repeat Offenders.** Devices that keep failing for no clear reason, with the other devices that failed at the same moment. Failures that arrive together usually share a cause. "Repeat Offender Threshold" on the [Advanced](Advanced) screen sets how many failures in a week earn a place here.

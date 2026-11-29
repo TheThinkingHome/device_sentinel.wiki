@@ -34,7 +34,7 @@ A door sensor in our laundry room checks in about once an hour. Twice in Novembe
 
 ## Quiet a Device You Rarely Use
 
-Some devices speak only when someone uses them: a guest-room light, a button, a spare plug. Silence is normal for them, so a freeze report tells you very little. Press "Mute freeze" on the device's page. You still hear about it if Home Assistant loses the device. The Recommendations tab's Slow Reporting Devices card lists the likely ones. [Exclusions and Muting](Exclusions-and-Muting) explains the other choices.
+Some devices speak only when someone uses them: a guest-room light, a button, a spare plug. Silence is normal for them, so a freeze report tells you very little. Press "Mute freeze" on the device's page. You still hear about it if Home Assistant loses the device. The Recommendations tab's Slow Reporting Devices card lists the likely ones. A Lightwave device its hub can reach is never called frozen, so it isn't on the card. [Exclusions and Muting](Exclusions-and-Muting) explains the other choices.
 
 ## Change How Long It Waits
 

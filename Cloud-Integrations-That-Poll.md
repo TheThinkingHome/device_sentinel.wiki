@@ -3,7 +3,7 @@ Some integrations never hear your devices directly. They ask the maker's cloud f
 ## What You'll See
 
 - **A note on the integration.** On the dashboard's Integrations tab and the integration's own page, a note says what Device Sentinel can and can't see through that cloud. There's nothing you need to do about it.
-- **One problem when the cloud stops.** "Alarm.com stopped updating: 15 devices not heard from" appears as one line on [the Problem List](The-Problem-List), and your phone is alerted, instead of fifteen separate faults hours later. The line clears when the cloud answers again.
+- **One problem when the cloud stops.** "Alarm.com stopped updating: 15 devices not heard from" appears as one line on [the Problem List](The-Problem-List), and your phone is alerted, instead of fifteen separate faults hours later. The notification card says "Alarm.com stopped updating". The line clears when the cloud answers again.
 - **A burst of updates** reads as "Alarm.com updated 15 devices at once", not as a fault.
 
 Each device is still reported if Home Assistant marks it unavailable.

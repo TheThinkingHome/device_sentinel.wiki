@@ -141,7 +141,7 @@ No. Muting stops the reporting, not the learning. Unmute it and Device Sentinel 
 
 ### 21. What Does "Never Reported" Mean?
 
-Device Sentinel has not heard from the device in the 48 hours since it first saw it: usually a dead battery, no power, or a leftover entry for a device that is gone. If the Recommendations tab lists it under Last Seen Sensor Switched Off, turn that sensor on.
+Device Sentinel has not heard from the device in the 48 hours since it first saw it: usually a dead battery, no power, or a leftover entry for a device that is gone. If the Recommendations tab lists it under Last Seen Sensor Switched Off, turn that sensor on. After 14 days it also shows under Devices That Have Never Reported on the Recommendations tab: check the device, or exclude it from the card if it is gone.
 
 ### 22. Why Isn't a Dead Device in the "Device: frozen" Sensor?
 

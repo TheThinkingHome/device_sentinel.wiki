@@ -2,9 +2,17 @@ Installing takes a few minutes. The first two weeks are when Device Sentinel lea
 
 ## Install It
 
-[![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TheThinkingHome&repository=device_sentinel&category=integration)
+[![Open Device Sentinel in your Home Assistant's Marketplace, or in HACS before 2026.11.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TheThinkingHome&repository=device_sentinel&category=integration)
 
-Device Sentinel is in the HACS default store and needs Home Assistant 2026.5 or newer.
+Device Sentinel is in the Home Assistant Marketplace, and in HACS before Home Assistant 2026.11. It needs Home Assistant 2026.5 or newer.
+
+On Home Assistant 2026.11 and newer:
+
+1. Go to Settings, Marketplace, search for Device Sentinel and open it.
+2. Select Install, then Install again in the dialog.
+3. If the setup page doesn't open on its own, go to Settings, Devices & services, Add Integration, and search for Device Sentinel. If Home Assistant needs a restart first, a repair under Settings, System, Repairs restarts it for you.
+
+On Home Assistant 2026.5 to 2026.10:
 
 1. Open HACS, search for Device Sentinel and open it.
 2. Click Download, then restart Home Assistant.
@@ -50,7 +58,7 @@ Home Assistant OS and Supervised already allow enough time.
 
 ## Remove Device Sentinel
 
-Go to Settings, Devices & services, Device Sentinel, open the three-dot menu and choose Delete. Then remove it in HACS. Device Sentinel deletes everything it wrote, unless you keep your settings as below.
+Go to Settings, Devices & services, Device Sentinel, open the three-dot menu and choose Delete. Then uninstall it: in the Marketplace, open Device Sentinel, then the three-dot menu, then Uninstall; before Home Assistant 2026.11, remove it in HACS. Device Sentinel deletes everything it wrote, unless you keep your settings as below.
 
 To stop Device Sentinel for a while, choose Disable in the same menu instead. It keeps everything, history included, and picks up where it left off when you enable it again.
 

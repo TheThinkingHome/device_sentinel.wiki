@@ -3,7 +3,8 @@ Lightwave Smart tells Home Assistant whether its hub is connected to Lightwave's
 ## What You Get
 
 - **A hub that loses its link is one problem.** Within about five minutes of the hub losing its connection, you get one line on [the Problem List](The-Problem-List), "Hub down", with the number of devices it controls. The devices behind it wait for the hub instead of each becoming a problem of its own.
-- **A device the hub can't reach is listed at once.** When a device's Connectivity sensor turns off, the device goes on the Problem List as unavailable within a minute, and it recovers when the sensor turns back on.
+- **A device the hub can't reach is listed at once.** When a device's Connectivity sensor turns off, the device goes on the Problem List as unavailable within a minute, and it recovers when the sensor turns back on. Its phone alert waits a few minutes in case the hub is the cause: if the hub goes down in that time, the device moves under the hub's row and you get one alert for the hub.
+- **No short drop-outs.** A Lightwave device reports no signal, so its outages are listed as unavailable, never as short drop-outs.
 - **A dimmer used once a week is never reported frozen** while the hub can reach it.
 - **Muting the hub mutes only the hub going down** ([Exclusions and Muting](Exclusions-and-Muting)). A device the hub can't reach is still listed, unless you mute the device itself.
 

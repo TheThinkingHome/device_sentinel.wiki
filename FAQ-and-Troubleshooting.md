@@ -91,7 +91,7 @@ A day when a device's radio link was weaker than its own normal by more than you
 
 ### 10. What Is the Difference Between a Low and a Falling Battery?
 
-Low is at or under its battery type's threshold today: 10% for alkaline, 20% for lithium, other and rechargeable by default. Falling will reach your threshold within Days Till Low Warning, 30 days by default. A battery falling faster and faster is reported; one falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends. See [Low Battery](Low-Battery).
+Low means the battery reached its type's threshold, 10% for alkaline, 20% for lithium, other and rechargeable by default, and has not been replaced or recharged since. Falling will reach your threshold within Days Till Low Warning, 30 days by default. A battery falling faster and faster is reported; one falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends. See [Low Battery](Low-Battery).
 
 ### 11. Where Does a Device's Battery Type Come From?
 
@@ -149,7 +149,7 @@ The sensor is switched off at install; turn it on from the integration's entitie
 
 ### 23. My Battery Is Above the Threshold but Still Reported Low
 
-A low battery stays reported until it reads three points above its threshold, 23% at the default of 20%. A cell hovering at the line doesn't alert you each time it wobbles.
+A low battery stays reported until you replace or recharge it. A tired cell climbs back a few points at rest and falls again, so 13% after a low of 10% is still the same tired cell. It clears when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. See [Low Battery](Low-Battery).
 
 ### 24. A Device Keeps Dropping Out. How Do I Stop Hearing About It?
 

@@ -95,7 +95,7 @@ Low means the battery reached its type's threshold, 10% for alkaline, 20% for li
 
 ### 11. Where Does a Device's Battery Type Come From?
 
-From your answer for that device first, then your answer for another device of the same model, then the device library of [Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes), which is built into Device Sentinel. You don't need Battery Notes installed, and an installed Battery Notes is never read. A device none of these covers reads "Not Set" beside Power on its page; press it to choose the battery, and your answer covers each device of the same model.
+From your answer for that device first, then your answer for another device of the same model, then the device library of [Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes), which is built into Device Sentinel, then the battery a Matter device names for itself. You don't need Battery Notes installed, and an installed Battery Notes is never read. A device none of these covers reads "Not Set" beside Power on its page; press it to choose the battery, and your answer covers each device of the same model.
 
 ### 12. Can a Battery I Enter Help Battery Notes?
 

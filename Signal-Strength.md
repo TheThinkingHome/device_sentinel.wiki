@@ -10,7 +10,7 @@ It needs 21 days of readings to learn a device's normal. Until then the device i
 
 ## Normal and Normal Low
 
-On Signal Trends, NORMAL is the device's typical reading over the weeks before this one, and CHANGE is how far this week has moved from it. TIMES ITS USUAL SWING says the same in the device's own terms: its usual swing is how far its signal normally moves from one day to the next, so "−3.0×" means this week sits three of those swings below normal. Red is 2 or more below, green 2 or more above. NORMAL LOW is the low end of its usual days. A day that falls well below it is a bad day, and the BAD-DAY LINE column shows where that starts. The device's chart draws the red bad-day line only once it has had a bad day.
+On Signal Trends, NORMAL is the device's typical reading over the weeks before this one, and CHANGE is how far this week has moved from it. VARIANCE says the same in the device's own terms: its usual swing is how far its signal normally moves from one day to the next, and VARIANCE is how many of those swings this week sits from normal, so "−3.0×" means three swings below. Red is 2 or more below, green 2 or more above. NORMAL LOW is the low end of its usual days. A day that falls well below it is a bad day, and the BAD-DAY THRESHOLD column shows where that starts. The device's chart draws the red bad-day threshold only once it has had a bad day.
 
 ![A device's radio link against its own normal](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Signal%20Failing%20-%20Temperature%20Living%20Room.png)
 
@@ -20,7 +20,7 @@ A device's readings before a re-pair, or before your Zigbee network moved to ano
 
 ## What You'll Hear About
 
-- **Short drop-outs:** a device that disappears for a few minutes and comes back, twice or more in 12 hours. It goes on the [Problem List](The-Problem-List) once Device Sentinel has learned the device, after about a week. Check its signal, and the router it connects through.
+- **Short drop-outs:** a device that disappears for a few minutes and comes back, twice or more in 12 hours. It goes on the [Problem List](The-Problem-List) once Device Sentinel has learned the device, after about a week. Check its signal, and the router it connects through. A device behind a hub, such as a Tado valve or a Lightwave socket, reports no signal, so it never has short drop-outs: its outages are listed as unavailable.
 - **A stuck reading:** a signal stuck at the very end of the scale for three days means the device stopped reporting its signal. It goes on the Problem List as "signal railed".
 
 A weak day on its own raises no alert. You see it on Signal Trends and on the device's page, in Advanced view.

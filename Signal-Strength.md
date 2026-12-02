@@ -10,7 +10,7 @@ It needs 21 days of readings to learn a device's normal. Until then the device i
 
 ## Normal and Normal Low
 
-On Signal Trends, NORMAL is the device's typical reading over the weeks before this one, and CHANGE is how far this week has moved from it. NORMAL LOW is the low end of its usual days. A day that falls well below it is a bad day, and the BAD-DAY LINE column shows where that starts. The device's chart draws the red bad-day line only once it has had a bad day.
+On Signal Trends, NORMAL is the device's typical reading over the weeks before this one, and CHANGE is how far this week has moved from it. TIMES ITS USUAL SWING says the same in the device's own terms: its usual swing is how far its signal normally moves from one day to the next, so "−3.0×" means this week sits three of those swings below normal. Red is 2 or more below, green 2 or more above. NORMAL LOW is the low end of its usual days. A day that falls well below it is a bad day, and the BAD-DAY LINE column shows where that starts. The device's chart draws the red bad-day line only once it has had a bad day.
 
 ![A device's radio link against its own normal](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Signal%20Failing%20-%20Temperature%20Living%20Room.png)
 

@@ -10,7 +10,7 @@ Each kind of battery has its own threshold. A battery at or below it is reported
 - **"Lithium and Other Batteries" (20% by default):** 3 V lithium cells such as the CR2032, lithium AA and AAA, other batteries, and any battery whose type isn't set. A lithium cell holds near full and then falls fast.
 - **"Rechargeable Batteries" (20% by default):** built-in rechargeable packs, LIR cells, 18650 cells, LiFePO4 and NiMH cells.
 
-The type comes from Battery Notes' library or from what you set on the device's page. Set a battery's type, and it's judged by the right threshold.
+The type comes from what you set on the device's page, from Battery Notes' library, or from a Matter device that names its own battery. Set a battery's type, and it's judged by the right threshold.
 
 A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. Lower a threshold, or set a type with a lower one, and a battery above the new line clears at once.
 

@@ -2,7 +2,7 @@ Zigbee, Thread and 2.4 GHz Wi-Fi share the same airwaves. When a Wi-Fi network s
 
 ## What You'll See
 
-**On the Networks tab.** A chart, What the Server Hears, shows the Wi-Fi networks your Home Assistant server hears, each as wide as its channel and as tall as its signal. Yours are in colour and your neighbours' in grey. Zigbee channels 11 to 26 run along the top, with your Zigbee and Thread networks marked. A Wi-Fi network turns red where it covers one of your channels and is yours, or is a neighbour's heard strongly.
+**On the Networks tab.** A chart, What the Server Hears, shows the Wi-Fi networks your Home Assistant server hears, each as wide as its channel and as tall as its signal. Yours are in colour and your neighbours' in grey. Zigbee channels 11 to 26 run along the top, with your Zigbee and Thread networks marked. A Wi-Fi network turns red where it covers one of your channels and is yours, or is a neighbour's heard strongly. The chart shows what your server hears; a coordinator in another room can hear something else.
 
 ![The Networks tab: the Wi-Fi networks the server hears beside the Zigbee channels, and each network with its devices and last outage](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Network%20Tab.png)
 

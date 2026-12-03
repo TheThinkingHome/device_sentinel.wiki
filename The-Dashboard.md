@@ -17,8 +17,20 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
 - **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
+- **What's New:** after an update, what changed since the version you last read about, one line per release, with any breaking change first. It is also where you report a problem, suggest a feature, ask a question or share your house's data with the developer. See [What's New](#whats-new) below.
 
 Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
+
+## What's New
+
+After each update, a What's New tab appears after Recommendations, with the version you installed beside its name. A new install shows a welcome instead.
+
+- **Breaking Changes:** anything you need to change, such as an automation, and the release it came in. Most updates say "None in this update."
+- **What's New:** one line for each release since you last opened the page, so going from one Latest release to the next shows everything in between. The release notes on GitHub have the rest.
+- **What I'm Looking For Right Now:** the hardware, tests or opinions that would help the project most.
+- **Talk to the Developer:** choose Report a problem, Suggest a feature, Contribute my house's data or Ask a question, and fill in the boxes. The button opens GitHub in a new tab with your words and versions already filled in. For a problem or your house's data, it also downloads your diagnostics: open the file and check it, since it names your devices, then drag it into the form and press Create. With Contribute, the [Extended Diagnostics](Extended-Diagnostics) switches and Share Names in Diagnostics are on the page, and ticking one changes the setting. You need a GitHub account. Device Sentinel sends nothing itself.
+
+Tick "Hide this page until the next update" to take the tab off the row; it comes back after the next update. To turn it off permanently, untick "Show What's New After an Update" in [Advanced](Advanced).
 
 ## The ⋮ Menu
 

@@ -1,6 +1,6 @@
 Own a hub or integration that Device Sentinel doesn't fully support yet? This screen lets you collect the readings that support is built from. Nobody working on Device Sentinel owns one of everything, so your house can make it better for everyone with the same hardware.
 
-Find it under Settings, Devices & services, Device Sentinel, Configure, Extended Diagnostics.
+Find it under Settings, Devices & services, Device Sentinel, Configure, Extended Diagnostics. The same switches are on the dashboard's [What's New](The-Dashboard#whats-new) tab, under Contribute my house's data.
 
 ## What Turning It On Does
 
@@ -17,6 +17,8 @@ The list shows only hardware found on your system. "Problem Sensors and Polling"
 3. **Run a test or two,** and write down the time: take the battery out of a sensor until it shows frozen, unplug a plug for 10 minutes, or unplug your hub for 10 minutes.
 4. **Download your diagnostics:** Settings, Devices & services, Device Sentinel, the three-dot menu, "Download diagnostics".
 5. **Open an issue** on the [repository](https://github.com/TheThinkingHome/device_sentinel/issues), titled with the hardware, such as "Extended Diagnostics: Z-Wave". Say what you tested and when, and attach the file.
+
+Or do steps 4 and 5 from the dashboard's [What's New](The-Dashboard#whats-new) tab: choose Contribute my house's data, fill in the boxes and press "Download diagnostics and open GitHub".
 
 To stop, untick the hardware. What was collected is removed at midnight.
 

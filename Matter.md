@@ -6,7 +6,7 @@ When Matter loses touch with a device, Home Assistant marks it unavailable, and 
 
 A Matter device that only speaks when used, such as a light, plug, switch, button, lock or blind, is never reported frozen while Home Assistant shows it available. A Matter sensor, or a device behind a Matter bridge, is judged by how often it usually reports. Each device's page says how it is judged.
 
-Each message a Matter device sends counts as Device Sentinel hearing it, even one that changes nothing on screen. A battery sensor or smoke alarm that checks in a few times a day without its reading changing is no longer taken for silent. On one tester's house, buttons and a smoke detector whose readings hadn't changed for a week were heard at least once a day. A device behind a Matter hub is still judged by its readings alone.
+Each message a Matter device sends counts as Device Sentinel hearing it, even one that changes nothing on screen. A battery sensor or smoke alarm that checks in a few times a day without its reading changing is never taken for silent. A device behind a Matter hub is still judged by its readings alone.
 
 **Batteries.** Many Matter battery devices say which battery they take. Device Sentinel fills that in on the device's page when neither your answer nor Battery Notes' library names it, for example "CR123A" for a smoke sensor the library doesn't list. A device that says nothing, such as most plugs and lamps, is left for you to set.
 

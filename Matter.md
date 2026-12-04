@@ -18,6 +18,8 @@ If the Matter integration itself fails, you get one line naming it, not one per 
 
 **Devices behind a hub that update together.** Some hubs, such as Aqara's, pass all their devices to Home Assistant at the same moment, every few minutes. Device Sentinel learns those devices' rhythm from that update, and the Matter page on the Integrations tab names them: "The 18 devices behind Aqara Hub M3 update together". It can tell you when they all stop, but not when one of them fails. Your other Matter devices are still judged one by one. To help Device Sentinel do better with these hubs, tick "Hub: Aqara" in [Extended Diagnostics](Extended-Diagnostics).
 
+**Devices behind a hub that only reports changes.** Some hubs, such as Aqara's for its leak sensors, pass a reading to Home Assistant only when it changes. The device's check-ins stay between it and the hub. Device Sentinel knows only what the hub shares, so it reports such a device when the hub marks it offline. That happens on the hub's own timetable, which differs from hub to hub.
+
 ## Thread and Wi-Fi Tips
 
 Thread devices reach Home Assistant through a border router, such as a Home Assistant Connect ZBT-1, an Apple TV, a HomePod or a Google Nest hub. Plugs and bulbs usually carry the traffic for battery devices, so if several Thread devices drop at once, check the plugs and bulbs near them first.

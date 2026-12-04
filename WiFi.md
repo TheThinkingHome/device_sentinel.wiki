@@ -49,6 +49,7 @@ Most mini PCs and Raspberry Pis have one built in; Home Assistant Green and many
 - **Keep it away from your Zigbee stick.** Both use 2.4 GHz, so use an extension cable.
 - **In a virtual machine,** pass the adapter through to it.
 - **Home Assistant OS or Supervised only.** A Container or Core install can't use an adapter; a router integration, below, catches an outage instead.
+- **Plugged in, but not heard?** If the Wi-Fi page on the Networks tab says Home Assistant lists no Wi-Fi adapter, look in Settings, System, Network. The adapter should be listed there.
 
 Plugged in, it appears beside any built-in adapter under its own name. Device Sentinel uses the one connected to a network.
 

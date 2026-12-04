@@ -25,6 +25,7 @@
 - [Matter](Matter)
 - [Lutron Caséta](Lutron-Caseta)
 - [Lightwave](Lightwave)
+- [Tado](Tado)
 - [Cloud Integrations That Poll](Cloud-Integrations-That-Poll)
 
 **Day to Day**

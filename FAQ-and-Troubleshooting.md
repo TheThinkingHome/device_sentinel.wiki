@@ -45,6 +45,8 @@ Quick answers to setup questions, and to things that look wrong but usually aren
 32. [A Device Has the Wrong Type. Does It Matter?](#32-a-device-has-the-wrong-type-does-it-matter)
 33. [I Found a Bug. What Do You Need?](#33-i-found-a-bug-what-do-you-need)
 34. [A Device Is Working but Still Listed After a Restart. Why?](#34-a-device-is-working-but-still-listed-after-a-restart-why)
+35. [Signal Trends and Battery Trends Are Empty on My New Install. Is It Broken?](#35-signal-trends-and-battery-trends-are-empty-on-my-new-install-is-it-broken)
+36. [A Firmware Update Card Lists Some of My Devices. Is That Right?](#36-a-firmware-update-card-lists-some-of-my-devices-is-that-right)
 
 ---
 
@@ -91,7 +93,13 @@ A day when a device's radio link was weaker than its own normal by more than you
 
 ### 10. What Is the Difference Between a Low and a Falling Battery?
 
-Low means the battery reached its type's threshold, 10% for alkaline, 20% for lithium, other and rechargeable by default, and has not been replaced or recharged since. Falling will reach your threshold within Days Till Low Warning, 30 days by default. A battery falling faster and faster is reported; one falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends. See [Low Battery](Low-Battery).
+A battery that needs you is one of three things:
+
+- **Low:** it reached its type's threshold, 10% for alkaline, 20% for lithium, other and rechargeable by default, and has not been replaced or recharged since.
+- **Voltage falling:** a 3 V lithium cell's voltage is under 2.9 V, so it is near its end whatever its percentage shows. This is what the "Battery: falling" sensor counts.
+- **Decay accelerating:** its charge drops faster each week, so you hear before it reaches your threshold.
+
+A battery falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends, with no alert. See [Low Battery](Low-Battery).
 
 ### 11. Where Does a Device's Battery Type Come From?
 
@@ -189,7 +197,7 @@ Mostly for sorting and filtering. On a Matter device it also decides how the dev
 
 ### 33. I Found a Bug. What Do You Need?
 
-What you expected, what happened, and your diagnostics file (Settings, Devices and Services, Device Sentinel, the three-dot menu, "Download diagnostics"). Then open an issue on [GitHub](https://github.com/TheThinkingHome/device_sentinel/issues).
+What you expected, what happened, and your diagnostics file. The easiest way is Talk to the Developers, at the foot of any tab on [the dashboard](The-Dashboard#whats-new): choose Report a problem and fill in the boxes, and it downloads your diagnostics and opens GitHub with your versions filled in. Or open an issue on [GitHub](https://github.com/TheThinkingHome/device_sentinel/issues) yourself, with your diagnostics file (Settings, Devices and Services, Device Sentinel, the three-dot menu, "Download diagnostics").
 
 ### 34. A Device Is Working but Still Listed After a Restart. Why?
 

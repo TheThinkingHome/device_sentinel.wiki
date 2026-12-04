@@ -13,7 +13,7 @@ When your MQTT broker stops or your Zigbee coordinator loses power, all the devi
 - "Zigbee2MQTT down: 74 of 74 total devices unavailable"
 - "Zigbee2MQTT recovering: 3 of the 74 devices that went down remain unavailable"
 
-The line clears when the devices are back. The same happens when your [Wi-Fi](WiFi) drops. A device that doesn't come back after the outage gets its own line: it's the most useful line on the list.
+The line clears when the devices are back. The same happens when your [Wi-Fi](WiFi) drops, and when a [Tado](Tado), [Lightwave](Lightwave) or [Lutron](Lutron-Caseta) hub goes down: "Hub down, 12 devices that it controls". After a Tado or Lightwave hub comes back, a device that hasn't reconnected yet reads "unavailable, its hub came back at 11:55; it may be slow to reconnect", with no alert for up to 30 minutes. A device that doesn't come back after the outage gets its own line: it's the most useful line on the list.
 
 ## Tick a Problem to Acknowledge It
 

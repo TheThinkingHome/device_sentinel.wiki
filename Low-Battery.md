@@ -14,7 +14,7 @@ The type comes from what you set on the device's page, from Battery Notes' libra
 
 A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. Lower a threshold, or set a type with a lower one, and a battery above the new line clears at once.
 
-The Problem List says when the battery crossed its threshold and what to do, for example "Door 2nd Bedroom: battery 13.5%, crossed the threshold on Nov 24, replace or recharge it". On Battery Trends it is listed as "crossed the threshold".
+The Problem List says when the battery crossed its threshold and what to do, for example "Door 2nd Bedroom: battery 13.5%, crossed the threshold on Nov 24, replace or recharge". On Battery Trends it is listed as "crossed the threshold".
 
 A low battery whose voltage is also under 2.9 V shows both, for example "battery 9%, 2.4 V".
 

@@ -19,6 +19,7 @@ On a mini PC with an SSD, keep the defaults.
 - **"How Much History to Keep":** how far back each device's daily record goes, from 30 to 360 days (180 by default). Lowering it takes effect at midnight, so you can undo a mistake.
 - **"Maintenance Window in Minutes":** how long [Maintenance Mode](Maintenance-Mode) lasts once pressed (10 by default).
 - **"Integrations That Report Cached Values":** which integrations show old values after a restart. [After a Restart](After-a-Restart) explains it.
+- **"Keep Settings After Removal":** off by default. Turn it on before you delete Device Sentinel, and your settings and device answers come back when you add it again ([Installation and Setup](Installation-and-Setup#keep-your-settings-for-a-reinstall)).
 
 ## Start a Device Over
 

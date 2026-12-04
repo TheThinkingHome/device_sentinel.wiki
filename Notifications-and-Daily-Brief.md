@@ -34,7 +34,7 @@ Turn on "Enable Quiet Hours" and set "Start" and "End". During them, Normal-Prio
 
 ## Add a Card to Home Assistant's Notifications
 
-"Create a Persistent Notification" adds one silent card with a line each for Device, Battery and Signal. It reads "All devices reporting." when nothing is wrong.
+"Create a Persistent Notification" adds one silent card with a line each for Device, Battery and Signal. It reads "All devices reporting." when nothing is wrong, and "No new problems." with the number acknowledged when you've acknowledged everything listed.
 
 ## Acknowledge a Problem You Already Know About
 

@@ -30,7 +30,7 @@ Fires when you tick a problem on the Problem List. Unticking fires the fault aga
 
 ### `device_sentinel_withdrawn`
 
-Fires when a problem leaves the list because the device is no longer watched: excluded, [muted](Exclusions-and-Muting), set aside or removed. It also fires, with the reason `hub_down`, when a device behind a Tado or Lightwave hub goes under the hub's own outage. It closes a fault, but it isn't a recovery.
+Fires when a problem leaves the list because the device is no longer watched: excluded, [muted](Exclusions-and-Muting), set aside or removed. It also fires with the reason `hub_down` when a device behind a Tado or Lightwave hub goes under the hub's own outage, or comes back within 30 minutes of the hub, and with the reason `gap_grew` when a device listed as not reporting leaves the list because its usual wait grew past its silence. It closes a fault, but it isn't a recovery.
 
 ## Outage Events
 

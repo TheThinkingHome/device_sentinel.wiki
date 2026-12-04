@@ -34,6 +34,4 @@ A device belongs to the bridge it sits under in Home Assistant, or to the bridge
 
 Device Sentinel finds a bridge's base topic up to four levels deep, such as `zigbee2mqtt-upstairs` or `home/upstairs/zigbee2mqtt`, and follows a bridge that is renamed or moved to a new topic. A bridge on a deeper topic gets no sensor or card of its own.
 
-A house with one bridge on `zigbee2mqtt` sees no change. `sensor.device_sentinel_bridge_zigbee2mqtt` keeps its name and your automations, and past outages stay where they were.
-
 Support for several bridges was contributed by Reifircax.

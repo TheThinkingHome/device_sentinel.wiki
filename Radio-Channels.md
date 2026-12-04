@@ -22,7 +22,7 @@ When a neighbour's strong Wi-Fi is in the way and your Zigbee devices already sh
 
 Device Sentinel never changes a channel itself. A card goes away once the overlap is gone.
 
-**If your router won't let you choose,** as with TP-Link Deco, tick the card's Acknowledged box. It stays quiet until the advice changes.
+**If your router won't let you choose,** as with TP-Link Deco, tick the card's Acknowledged box. A card about a crowded channel stays ticked while your server hears your Wi-Fi, even when the neighbour fades for a few days or the card names another channel. A card about your Wi-Fi covering a Zigbee or Thread channel comes back if that changes.
 
 ## What You Need
 

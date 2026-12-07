@@ -30,13 +30,23 @@ From about day 7, a device that stays quiet much longer than usual is reported a
 
 ## Turn On the Sensors It Needs
 
-Many integrations ship useful sensors switched off. Open the Recommendations tab on [the dashboard](The-Dashboard) and press the button on each row:
+Device Sentinel detects as much as it can on its own, but a few details from you help it work more accurately in your home. To keep setup easy, the Recommendations tab walks you through it one step at a time over the first two weeks. A card at the top of the tab shows the step you're on:
+
+1. **Day 1:** turn on the sensors Home Assistant switched off.
+2. **Day 1, once step 1 is done:** choose your Wi-Fi network, if your server has a Wi-Fi adapter.
+3. **Day 3:** exclude the integrations that aren't hardware.
+4. **Day 7:** set each device's battery or power source.
+5. **Day 14:** your missing device types, areas and names, for easier sorting and better descriptions in alerts and recommendations.
+
+A step opens on its day once the steps before it are done. Tick a step's Acknowledged box to skip it. By day 14 all the steps are open. If you'd rather do everything at once, press "Show all recommendations". Problems, such as a battery to confirm, show from day 1.
+
+Many integrations ship useful sensors switched off. In step 1, press the button on each row:
 
 - **Last Seen Sensor Switched Off.** The most important one. With Last Seen on, a dead device is caught in minutes, not hours.
 - **Battery Sensor Switched Off.** Lets Device Sentinel warn you about batteries.
 - **Z-Wave Status Switched Off.** Lets Device Sentinel report a Z-Wave device the moment Z-Wave loses it.
 
-While you're there, set each device's power source and type. A low battery warning can then name the battery to buy.
+In step 4, set each device's battery or power source. A low battery warning can then name the battery to buy.
 
 ## Go Through the Settings
 

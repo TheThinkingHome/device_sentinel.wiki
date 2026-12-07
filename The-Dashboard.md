@@ -4,7 +4,7 @@ The dashboard shows what is wrong in your house and lets you fix most of it from
 
 ## Simple or Advanced
 
-Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple; the switch at the top changes the view. Detection and alerts are the same in both.
+Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple. The switch at the top changes the view, and the dashboard opens in the view you chose last time. Detection and alerts are the same in both.
 
 Times and dates follow your own Home Assistant profile, under Localization: a 12-hour or 24-hour clock and the day before or after the month. The time zone is always Home Assistant's own, so a time on the dashboard matches the time in a push, wherever you read it. A choice that leaves it to the browser, such as "Use system locale", follows your profile's language instead.
 
@@ -14,7 +14,7 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)).
 - **Signal Trends:** in Advanced, which radio links are weaker than their own normal ([Signal Strength](Signal-Strength)).
 - **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)). Integrations that only offer services, with no devices, are gathered under "Integrations with nothing to watch": press Show to see them.
-- **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. In Advanced, a chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
+- **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. A chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
 - **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
 - **What's New:** after an update, what changed since the version you last read about, one line per release, with any breaking change first. It is also where you report a problem, suggest a feature, ask a question or share your house's data with the developers. See [What's New](#whats-new) below.

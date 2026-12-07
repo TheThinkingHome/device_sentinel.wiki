@@ -16,7 +16,7 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)). Integrations that only offer services, with no devices, are gathered under "Integrations with nothing to watch": press Show to see them.
 - **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. A chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
-- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it.
+- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it. A new install gets them in steps over its first 14 days, so the first visit is not a long list: see [Installation and Setup](Installation-and-Setup#turn-on-the-sensors-it-needs).
 - **What's New:** after an update, what changed since the version you last read about, one line per release, with any breaking change first. It is also where you report a problem, suggest a feature, ask a question or share your house's data with the developers. See [What's New](#whats-new) below.
 
 Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
@@ -46,7 +46,7 @@ Everything about one device, and the buttons to fix it.
 ![A device's page on the dashboard: a door sensor reported frozen](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Frozen.png)
 
 - **Status and the bar:** whether it's reporting, frozen, unavailable or never reported. The bar is green while all is normal, yellow when the device is quieter than usual, red when frozen, and gray when unavailable or muted.
-- **Type, area and power:** "Not Set" means nobody has set it. Click it to set it. A battery type covers each device of the same model, so a low battery warning can name the battery to buy.
+- **Type, area and power:** "Not Set" means nobody has set it. Click it to set it. A battery type covers each device of the same model, so a low battery warning can name the battery to buy. With 8 or more areas or labels to choose from, a search box sits above the list: type part of a name and press Enter to pick the first match.
 - **Notes:** your own words about the device, such as when you installed it.
 - **Battery last replaced:** confirm, change or cancel a new battery Device Sentinel noticed.
 - **Mutes:** "Mute freeze", "Mute unavailable", "Mute battery", "Mute signal" and "Mute everything".

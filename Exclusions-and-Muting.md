@@ -10,7 +10,7 @@ Exclude an integration whose devices aren't hardware that can fail: tools such a
 
 A new install already excludes phone apps, wall tablets, Spook, Ping, your router and the TV and media players. Take one off and it stays off. Others worth excluding get a card on the dashboard's Recommendations tab.
 
-To exclude one device, pick it under "Devices to Exclude", or press "Exclude this device" on its page in the dashboard's Advanced view.
+To exclude one device, pick it under "Devices to Exclude", or press "Exclude this device" on its page in the dashboard.
 
 If two integrations see the same device, you don't need to exclude the copy. Device Sentinel watches one and lists the others under "Same hardware".
 

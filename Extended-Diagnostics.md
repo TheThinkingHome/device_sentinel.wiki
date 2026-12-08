@@ -6,7 +6,9 @@ Find it under Settings, Devices & services, Device Sentinel, Configure, Extended
 
 Ticking hardware under "Hardware to Study" adds its readings to your diagnostics download. It raises no alerts and changes nothing about how Device Sentinel behaves. Nothing is sent anywhere unless you attach the file to an issue yourself.
 
-The list shows only hardware found on your system. "Problem Sensors and Polling" appears on every system.
+The list shows only hardware found on your system. "Problem Sensors and Polling" and "Logged Errors" appear on every system.
+
+"Logged Errors" counts the warnings and errors Home Assistant writes to its log, by integration, by device and by hour. Some integrations, such as Leviton (Decora Wi-Fi), log a failed update and go on showing the device's last state, so the device doesn't show as unavailable. These counts show which devices fail that way and how often. Only the counts are kept, for 14 days, never the message itself.
 
 "Hub: Aqara" appears where an Aqara hub shares its devices through Matter or HomeKit Device. It records when each Aqara device turns unavailable or comes back, when several report at the same moment, and how long since each last reported. That shows whether Home Assistant can tell when a sensor behind the hub has died.
 

@@ -42,6 +42,7 @@ A step opens on its day once the steps before it are done. Tick a step's Acknowl
 
 Many integrations ship useful sensors switched off. In step 1, press the button on each row:
 
+- **Switch On to Watch.** A device with nothing switched on that reports, such as a Matter hub with only its Identify button on, can't be watched at all. This card names the one sensor that would let Device Sentinel watch it, often its signal strength (RSSI), and turns that one on.
 - **Last Seen Sensor Switched Off.** The most important one. With Last Seen on, a dead device is caught in minutes, not hours.
 - **Battery Sensor Switched Off.** Lets Device Sentinel warn you about batteries.
 - **Z-Wave Status Switched Off.** Lets Device Sentinel report a Z-Wave device the moment Z-Wave loses it.

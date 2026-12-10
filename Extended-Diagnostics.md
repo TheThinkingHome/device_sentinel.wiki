@@ -8,7 +8,7 @@ Ticking hardware under "Hardware to Study" adds its readings to your diagnostics
 
 The list shows only hardware found on your system. "Problem Sensors and Polling" and "Logged Errors" appear on every system.
 
-"Logged Errors" counts the warnings and errors Home Assistant writes to its log, by integration, by device and by hour. Some integrations, such as Leviton (Decora Wi-Fi), log a failed update and go on showing the device's last state, so the device doesn't show as unavailable. These counts show which devices fail that way and how often. Only the counts are kept, for 14 days, never the message itself.
+"Logged Errors" counts the warnings and errors Home Assistant writes to its log, by integration, by device and by hour. Some integrations, such as Leviton (Decora Wi-Fi), log a failed update and go on showing the device's last state, so the device doesn't show as unavailable. These counts show which devices fail that way and how often. Only the counts are kept, for 14 days, never the message itself, and never the name of one of your automations or scripts: an error from one is counted as "automation" or "script". Counting starts the moment you tick it.
 
 "Hub: Aqara" appears where an Aqara hub shares its devices through Matter or HomeKit Device. It records when each Aqara device turns unavailable or comes back, when several report at the same moment, and how long since each last reported. That shows whether Home Assistant can tell when a sensor behind the hub has died.
 

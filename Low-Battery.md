@@ -12,7 +12,13 @@ Each kind of battery has its own threshold. A battery at or below it is reported
 
 The type comes from what you set on the device's page, from Battery Notes' library, or from a Matter device that names its own battery. Set a battery's type, and it's judged by the right threshold.
 
-A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. Lower a threshold, or set a type with a lower one, and a battery above the new line clears at once.
+## Set a Threshold for One Device
+
+Some devices stop working long before their battery reads low. A door lock's motor can pull its cells down so far that it stops at 70%. Give that device a threshold of its own on its page: the "Low at" row, under "Battery level", shows the threshold its battery is judged by, such as "10%, the line for alkaline". In Advanced, press its pencil, enter a whole number from 1 to 99 and press Save. It then reads "70%, this device's own (alkaline is 10%)". Other devices keep their type's threshold. To go back, press the pencil and then "Use the alkaline line, 10%".
+
+The battery is judged again as soon as you save. Raise the threshold above today's level and it reads low straight away; lower it under a low battery's level and it clears. Simple shows the row only for a device with its own threshold.
+
+A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. Lower a threshold, for a type or for one device, or set a type with a lower one, and a battery above the new line clears at once.
 
 The Problem List says when the battery crossed its threshold and what to do, for example "Door 2nd Bedroom: battery 13.5%, crossed the threshold on Nov 24, replace or recharge". On Battery Trends it is listed as "crossed the threshold".
 

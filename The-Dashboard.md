@@ -4,7 +4,7 @@ The dashboard shows what is wrong in your house and lets you fix most of it from
 
 ## Simple or Advanced
 
-Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple. The switch at the top changes the view, and the dashboard opens in the view you chose last time. Detection and alerts are the same in both.
+Simple shows what is broken and what to do about it. Advanced adds trends, charts and setup details. A new install opens in Simple. The switch at the top changes the view, and the dashboard opens in the view you chose last time. Detection, alerts and the Recommendations tab are the same in both.
 
 Times and dates follow your own Home Assistant profile, under Localization: a 12-hour or 24-hour clock and the day before or after the month. The time zone is always Home Assistant's own, so a time on the dashboard matches the time in a push, wherever you read it. A choice that leaves it to the browser, such as "Use system locale", follows your profile's language instead.
 

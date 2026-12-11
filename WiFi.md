@@ -39,6 +39,8 @@ In Device Sentinel's Wi-Fi settings:
 
 Your server listens for the network the way a phone lists Wi-Fi names, so any router works. The Recommendations tab reminds you if your server has an adapter and no network is chosen.
 
+Each network you pick is judged on its own, and only from scans where your server's radio was listening. A scan that hears nothing at all, while your server has heard a neighbour's network in the last day, means the radio wasn't listening, not that your network went down. If the adapter is switched off or unplugged, or its scans stop counting for 5 minutes, your router integration (below) catches an outage instead, until the radio is heard again.
+
 ### No Wi-Fi Adapter?
 
 Most mini PCs and Raspberry Pis have one built in; Home Assistant Green and many servers don't. An inexpensive USB Wi-Fi adapter plugged into the server does the job.

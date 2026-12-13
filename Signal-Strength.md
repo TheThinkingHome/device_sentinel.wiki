@@ -25,6 +25,8 @@ A device's readings before a re-pair, or before your Zigbee network moved to ano
 
 A weak day on its own raises no alert. You see it on Signal Trends and on the device's page, in Advanced view.
 
+Signal shows how well a device hears its neighbours. How fast it carries out a command is a separate measure, in the RESPONSE column on Signal Trends: see [Response Times](Response-Times).
+
 The same door sensor's link quality dropped at the start of November and never recovered. Three weeks later, it stopped reporting. The weak days raised no alert, but Signal Trends and the device's page showed the trouble coming.
 
 ![A door sensor's link quality over four months, dropping at the start of November, three weeks before it stopped reporting](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Signal.png)

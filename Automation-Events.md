@@ -51,6 +51,28 @@ Fires each time a [Daily Brief](The-Daily-Brief) is sent, on its schedule or fro
 | `targets` | How many targets it was sent to. |
 | `sent` | How many took it. |
 
+## Response Event
+
+### `device_sentinel_response`
+
+Fires when a command to a Zigbee2MQTT device ends: answered, not answered, or replaced by a newer command. One event per device the command went to, so turning on five lights fires five. See [Response Times](Response-Times) for what is timed.
+
+| Field | What it is |
+|---|---|
+| `context_id` | The command's context, shared by every event from the same command. |
+| `device_id`, `entity_id`, `integration` | The device and the entity the command went to. |
+| `service` | The command, such as `light.turn_on` or `cover.close_cover`. |
+| `sent` | When Home Assistant sent it. |
+| `set_message` | When Zigbee2MQTT received it from Home Assistant, or null. |
+| `reported` | When the device reported the value asked for, or null. |
+| `gave_up` | When Device Sentinel stopped waiting, or null. |
+| `outcome` | `confirmed`, `no_response` or `superseded`. |
+| `usual_ms` | The device's normal time in milliseconds, or null while it is learning. |
+| `upstream_down` | The broker, bridge or network that was down, or null. |
+| `clock_stepped` | True if Home Assistant's clock was changed while it waited. |
+
+The times are local, to the microsecond, so you can work out any span you want: `reported` minus `sent` is the whole time, and `reported` minus `set_message` is the network's part. A command that changes nothing fires no event. Unlike the other events, this one also fires in the first minutes after a restart. Home Assistant's history keeps these events, about a thousand a day on a busy house. To leave them out, list `device_sentinel_response` under `exclude: event_types:` in the recorder's settings in `configuration.yaml`.
+
 ## When Nothing Fires
 
 - **Right after a restart.** A problem still true once the house has finished reporting is announced then, once. A brief sent still fires its event.

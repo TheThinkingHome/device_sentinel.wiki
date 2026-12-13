@@ -12,6 +12,8 @@ Times and dates follow the choices in the Home Assistant owner's profile, under 
 
 **Repeat Offenders.** Devices that keep failing for no clear reason, with the other devices that failed at the same moment. Failures that arrive together usually share a cause. "Repeat Offender Threshold" on the [Advanced](Advanced) screen sets how many failures in a week earn a place here.
 
+**Slow to Respond.** Each Zigbee2MQTT device that was slow to carry out commands yesterday, or did not carry one out, with its slowest time and its usual one. See [Response Times](Response-Times).
+
 **Recommendations.** Settings changes that would help, such as a notification target that no longer exists, or a sensor worth switching on.
 
 **Last 24 Hours.** Each event, newest first, timed to the second. On the dashboard this is called What Happened.

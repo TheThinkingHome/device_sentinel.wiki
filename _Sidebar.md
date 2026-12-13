@@ -13,6 +13,7 @@
 - [Freeze Detection](Freeze-Detection)
 - [Low Battery](Low-Battery)
 - [Signal Strength](Signal-Strength)
+- [Response Times](Response-Times)
 - [Radio Channels](Radio-Channels)
 - [Wi-Fi](WiFi)
 - [After a Restart](After-a-Restart)

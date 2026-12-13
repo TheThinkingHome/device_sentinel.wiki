@@ -1,4 +1,4 @@
-A light that takes five seconds to come on, or a lock that does not answer at all, is a device in trouble or a weak mesh, often before it stops reporting. Device Sentinel times how long each Zigbee2MQTT device takes to carry out a command from Home Assistant, learns its normal, and tells you when it gets slow.
+A light that takes five seconds to come on, or a lock that does not answer at all, is a device in trouble or a weak mesh, often before it stops reporting. Device Sentinel times how long each Zigbee2MQTT device takes to carry out a command from Home Assistant, learns its normal, and tells you when it gets slow. More networks are built and waiting to be checked: see [Other Networks](#other-networks).
 
 ## What Is Timed
 
@@ -40,6 +40,27 @@ A muted device is left out of the Daily Brief. Response times do not put a devic
 
 Each timed command ends with a `device_sentinel_response` event, one per device it was sent to. See [Automation Events](Automation-Events#device_sentinel_response).
 
-## Zigbee2MQTT Only
+## Other Networks
 
-Zigbee2MQTT is the one network where Device Sentinel hears the command leave Home Assistant, so the time the network takes can be told apart from the time Home Assistant takes. ZHA, Z-Wave, Matter and Wi-Fi devices are not timed yet.
+Zigbee2MQTT is timed. Device Sentinel can also follow commands on ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHome, Lutron Caséta, Motion Blinds and Tasmota, but each stays switched off until it is checked on a house that runs it. If you run one of them, you can help switch it on: tick "Response Times" under [Extended Diagnostics](Extended-Diagnostics) and send your diagnostics download. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
+
+On Zigbee2MQTT and Tasmota, Device Sentinel hears the command leave Home Assistant, so the time the network takes can be told apart from the time Home Assistant takes. On the others it times the whole trip, from the command to the device's answer.
+
+A few Z-Wave commands are not timed, because Home Assistant shows the new state the moment it sends them, before the device answers:
+
+- a light turned on without a brightness,
+- a garage door's warning signal switch.
+
+A Z-Wave device that sleeps between check-ins is not timed either: it carries out a command only when it wakes, which can be hours later.
+
+ZHA is given 2 minutes to answer, since it tries a command three times.
+
+## When a Device Is Not Timed
+
+A device that takes commands but is not timed says why on its page, in the Response card:
+
+- **On a network not switched on yet, or not built:** it says so and invites you to become a contributor tester.
+- **On a cloud integration:** the answer comes through the maker's cloud, so a slow answer could be the cloud's, not the device's.
+- **On an integration Home Assistant checks at set times:** the answer waits for the next check.
+
+The integration's own page says the same in one line. Nothing is shown for a sensor, a device that is set aside or excluded, or with Measure Response Times off.

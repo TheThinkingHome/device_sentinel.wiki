@@ -1,6 +1,10 @@
 This screen decides who hears about a problem, and when. Set it up so your phone interrupts you only when something needs you, and everything else waits for the morning.
 
-Find it under Settings, Devices & services, Device Sentinel, Configure, Notifications and Daily Brief.
+Find it under Settings, Devices & services, Device Sentinel, Configure, Notifications and Daily Brief, or on the dashboard's [Settings page](The-Dashboard#settings).
+
+## Name Your House
+
+"House Name" is the name your alerts and Daily Brief use. It reads "Device Sentinel" until you change it. If you run more than one Home Assistant, give each its own name, such as "Lake House", and an alert reads "Lake House: Battery", and the brief "Lake House Daily Brief". Up to 40 characters.
 
 ## Choose Who Gets Alerts
 
@@ -13,7 +17,7 @@ Leave High-Priority Targets empty for your first two weeks, while you clear out 
 
 ## What an Alert Looks Like
 
-Device Sentinel sends one alert for each kind of problem, titled Device, Battery or Signal, and each replaces the last one of its kind on your phone. It says what just happened, then a summary of what is still wrong. Each device is named with its room, such as "Temperature sensor (Kitchen) 15%".
+Device Sentinel sends one alert for each kind of problem, titled with your House Name and Device, Battery or Signal, such as "Device Sentinel: Battery", and each replaces the last one of its kind on your phone. It says what just happened, then a summary of what is still wrong. Each device is named with its room, such as "Temperature sensor (Kitchen) 15%".
 
 - A new problem makes a sound. A recovery arrives silently.
 - A problem that fixes itself within a few moments never reaches your phone.

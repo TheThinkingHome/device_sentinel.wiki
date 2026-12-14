@@ -16,7 +16,7 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 - **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)). Integrations that only offer services, with no devices, are gathered under "Integrations with nothing to watch": press Show to see them.
 - **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. A chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
-- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it. A new install gets them in steps over its first 14 days, so the first visit is not a long list: see [Installation and Setup](Installation-and-Setup#turn-on-the-sensors-it-needs).
+- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it. The tab opens on "Open", the cards you haven't acknowledged; "Closed" shows the ones you have, and "All" shows both. Each chip shows its count, and the tab's own count is the open cards. A new install gets them in steps over its first 14 days, so the first visit is not a long list: see [Installation and Setup](Installation-and-Setup#turn-on-the-sensors-it-needs).
 - **What's New:** after an update, what changed since the version you last read about, one line per release, with any breaking change first. It is also where you report a problem, suggest a feature, ask a question or share your house's data with the developers. See [What's New](#whats-new) below.
 
 Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
@@ -27,7 +27,7 @@ After each update, a What's New tab appears after Recommendations, with the vers
 
 - **What's New:** one line for each release since you last opened the page. An update to a Latest shows that Latest's own summary instead, the same whichever version you came from. Its title says how many breaking changes there are. Any breaking change comes first, in an orange band: something you need to change, such as an automation, and the release it came in. After an update to a Latest, the band is folded, "Breaking Changes (3) ▸": press it to open. The release notes on GitHub have the rest.
 - **From the Developers:** a few easy ways to help the project, such as starring it on GitHub, sharing your house's data or joining the discussion. "How to help" in its title opens the project's discussion thread on GitHub.
-- **Talk to the Developers:** choose Report a problem, Suggest a feature, Contribute my house's data or Ask a question, and fill in the boxes. They are the same text boxes the GitHub form asks for, title included; a list to choose from is asked on GitHub itself. The button opens GitHub in a new tab with your words and versions filled in. For a problem or your house's data, it also downloads your diagnostics: open the file and check it, since it names your devices, then drag it into the form and press Create. Optional files the form asks for, such as `device_telemetry.md`, each have their own button under Attachments. With Contribute, one line says which [Extended Diagnostics](Extended-Diagnostics) switches are on; press Change to see them, with Share Names in Diagnostics, and ticking one changes the setting. You need a GitHub account. Device Sentinel sends nothing itself.
+- **Talk to the Developers:** choose Report a problem, Suggest a feature, Contribute my house's data or Ask a question, and fill in the boxes. They are the same text boxes the GitHub form asks for, title included; a list to choose from is asked on GitHub itself. The button opens GitHub in a new tab with your words and versions filled in. For a problem or your house's data, it also downloads your diagnostics: open the file and check it, since it names your devices, then drag it into the form and press Create. Optional files the form asks for, such as `device_telemetry.md`, each have their own button under Attachments. With Contribute, one line says whether [Extended Diagnostics](Extended-Diagnostics) is on and which hardware is ticked; press Change to see the switches: Enable Extended Diagnostics, your hardware, and Share Names in Diagnostics. Each changes the setting at once, and the hardware can be ticked only while Extended Diagnostics is on. You need a GitHub account. Device Sentinel sends nothing itself.
 
 Tick "Hide until the next update", at the top right, to take the tab off the row; it comes back after the next update. To turn it off permanently, untick "Show What's New After an Update" in [Advanced](Advanced). Hidden or off, "Talk to the Developers" at the foot of every tab, beside the version, opens the page.
 
@@ -35,9 +35,17 @@ Tick "Hide until the next update", at the top right, to take the tab off the row
 
 - **Send Brief:** sends [the Daily Brief](The-Daily-Brief#send-it-now) at once, covering the last 24 hours. It is greyed out until a Daily Brief target is set, and says so.
 - **Regenerate Reports:** checks each device and rewrites the reports at once, instead of waiting for the next update.
-- **Settings:** opens Device Sentinel's page in Home Assistant, where Configure opens the settings.
+- **Settings:** opens the [Settings](#settings) page.
 
 A note beside Print says what happened, such as "Sent to 2 targets." or "Reports regenerated."
+
+## Settings
+
+The settings you change most, on the dashboard, under six headings: Notifications and Daily Brief, Exclusions and Muting, Low Battery, Wi-Fi, Advanced and Extended Diagnostics. Click a heading to open it. Every mute list is under Exclusions and Muting, each under its own name.
+
+Press any Save to save every change on the page. A heading with a change you haven't saved says "Not saved yet". If a setting can't be saved, such as an email address typed as a priority target, its heading opens and says why, what you typed stays, and every other change is saved.
+
+These are the same settings as Configure, under Settings, Devices & services, Device Sentinel, and changing one in either place changes it in both. The fine tuning stays in Configure: the freeze and signal trend settings, Storage Write Interval, Repeat Offender Threshold, Wi-Fi Confirmation Delay, Keep Settings After Removal and the Data Trim tool. The page links to Configure.
 
 ## A Device's Page
 

@@ -13,7 +13,7 @@ It does not matter how the command names the device: by name, area, floor or lab
 
 A command that changes nothing is not timed: turning on a light that is on, or setting a dimmer to the brightness it has. Buttons and text are not timed.
 
-A device on batteries is given 5 minutes to answer, since a battery lock or radiator valve checks in only every so often. Any other device is given 60 seconds.
+A device on batteries is given 5 minutes to answer, since a battery lock or radiator valve checks in only every so often. Any other device is given 60 seconds. Device Sentinel goes by the power set on the device's page first. Where none is set, a Zigbee2MQTT device goes by Zigbee2MQTT's own list, which calls some wall switches with no neutral wire battery powered: set such a switch as Mains Powered on its page and it is given 60 seconds.
 
 ## Its Normal
 
@@ -42,7 +42,7 @@ Each timed command ends with a `device_sentinel_response` event, one per device 
 
 ## Other Networks
 
-Zigbee2MQTT is timed. Device Sentinel can also follow commands on ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHome, Lutron Caséta, Motion Blinds and Tasmota, but each stays switched off until it is checked on a house that runs it. If you run one of them, you can help switch it on: tick "Response Times" under [Extended Diagnostics](Extended-Diagnostics) and send your diagnostics download. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
+Zigbee2MQTT is timed. Device Sentinel can also follow commands on ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHome, Lutron Caséta, Motion Blinds, Tasmota and Shelly, but each stays switched off until it is checked on a house that runs it. If you run one of them, you can help switch it on: tick "Response Times" under [Extended Diagnostics](Extended-Diagnostics) and send your diagnostics download. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
 
 On Zigbee2MQTT and Tasmota, Device Sentinel hears the command leave Home Assistant, so the time the network takes can be told apart from the time Home Assistant takes. On the others it times the whole trip, from the command to the device's answer.
 

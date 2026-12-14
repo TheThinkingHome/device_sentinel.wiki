@@ -20,6 +20,12 @@ If the Matter integration itself fails, you get one line naming it, not one per 
 
 **Devices behind a hub that only reports changes.** Some hubs, such as Aqara's for its leak sensors, pass a reading to Home Assistant only when it changes. The device's check-ins stay between it and the hub. Device Sentinel knows only what the hub shares, so it reports such a device when the hub marks it offline. That happens on the hub's own timetable, which differs from hub to hub.
 
+## Help Device Sentinel Learn Thread
+
+Device Sentinel doesn't yet watch Thread links or restarts on their own. To help build it, tick "Matter" in [Extended Diagnostics](Extended-Diagnostics). Your diagnostics download then shows, for each Thread device, what it tells Home Assistant about itself: its role, the router it hangs from and how well each hears the other, how often it restarts and why, and how old each of these is. Each border router's line says its role, whether its Thread network is running, and when its network splits or its address prefix changes.
+
+Device Sentinel only listens. It never asks a device for anything, so your Thread network carries no extra traffic, and no Thread address or prefix goes into the download. A test that helps: unplug one Thread plug for 30 seconds, and, if you have two border routers, unplug one for 10 minutes, then send a download the next morning with the times. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
+
 ## Thread and Wi-Fi Tips
 
 Thread devices reach Home Assistant through a border router, such as a Home Assistant Connect ZBT-1, an Apple TV, a HomePod or a Google Nest hub. Plugs and bulbs usually carry the traffic for battery devices, so if several Thread devices drop at once, check the plugs and bulbs near them first.

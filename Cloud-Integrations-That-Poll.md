@@ -17,6 +17,6 @@ Device Sentinel only sees what the cloud passes on. If the cloud says a device i
 
 - **Keep the integration watched,** so you hear when its cloud stops.
 - **Keep its health sensors on.** If a device has a Malfunction, Trouble or Connection State sensor switched off, turn it on from the device's page in Home Assistant.
-- **Help build support.** If [Extended Diagnostics](Extended-Diagnostics) offers your integration, tick it and "Problem Sensors and Polling", wait a day or two, and send your diagnostics.
+- **Help build support.** If [Extended Diagnostics](Extended-Diagnostics) offers your integration, turn on Enable Extended Diagnostics and tick it, wait a day or two, and send your diagnostics.
 
 If you think another integration on your system works this way, [open an issue](https://github.com/TheThinkingHome/device_sentinel/issues) with your diagnostics.

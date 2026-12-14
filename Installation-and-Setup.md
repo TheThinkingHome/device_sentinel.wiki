@@ -51,7 +51,7 @@ In step 4, set each device's battery or power source. A low battery warning can 
 
 ## Go Through the Settings
 
-Open Settings, Devices & services, Device Sentinel, Configure. The screens are in the order most people need them, and each has its own page in this wiki. Two are worth a minute in the first week:
+Open Settings, Devices & services, Device Sentinel, Configure, or Settings in the dashboard's ⋮ menu for the settings you change most. The screens are in the order most people need them, and each has its own page in this wiki. Two are worth a minute in the first week:
 
 - **[Notifications and Daily Brief](Notifications-and-Daily-Brief):** set Quiet Hours and send the Daily Brief when they end.
 - **[Advanced](Advanced):** read it if Home Assistant runs on an SD card.

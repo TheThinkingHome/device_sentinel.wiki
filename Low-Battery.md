@@ -67,6 +67,8 @@ A low battery names the battery, such as "2× CR2032", on the Problem List, on t
 
 When a battery's level jumps up, Device Sentinel knows you changed it and starts its forecast again. The device's page shows the date under "Battery Last Replaced" and asks you to confirm it, change it or cancel it. The Recommendations tab lists each one waiting.
 
+A rechargeable battery doesn't ask. When a device you've set as Rechargeable, or one with a rechargeable battery type such as an 18650, an LIR cell or NiMH, is charged, its page shows the date under "Battery Last Charged", and nothing waits for you. If the date is wrong, change it with the pencil.
+
 ## Where You See It
 
 Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery below its threshold, accelerating, or with its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. The rest are under Other Cells at the bottom: press Show to open it. A cell there above three times its threshold reads, for example, "above 60%", since forecasts start below that.

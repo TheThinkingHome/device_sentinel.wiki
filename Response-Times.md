@@ -1,4 +1,4 @@
-A light that takes five seconds to come on, or a lock that does not answer at all, is a device in trouble or a weak mesh, often before it stops reporting. Device Sentinel times how long each Zigbee2MQTT, ZHA, Z-Wave, Matter, ESPHome, Tasmota and Motion Blinds device takes to carry out a command from Home Assistant, learns its normal, and tells you when it gets slow. More networks are built and waiting to be checked: see [Other Networks](#other-networks).
+A light that takes five seconds to come on, or a lock that does not answer at all, is a device in trouble or a weak mesh, often before it stops reporting. Device Sentinel times how long each Zigbee2MQTT, ZHA, Z-Wave, Matter, ESPHome, Tasmota, Motion Blinds and Lutron Caséta device takes to carry out a command from Home Assistant, learns its normal, and tells you when it gets slow. Shelly is built and waiting to be checked: see [Other Networks](#other-networks).
 
 ## What Is Timed
 
@@ -42,16 +42,19 @@ Each timed command ends with a `device_sentinel_response` event, one per device 
 
 ## Other Networks
 
-Zigbee2MQTT is timed, and since 0.31.9 ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHome, Tasmota and Motion Blinds, each checked on a tester's house. Device Sentinel can also follow commands on Lutron Caséta and Shelly, but each stays switched off until it is checked on a house that runs it. If you run one of them, you can help switch it on: turn on Enable Extended Diagnostics, tick "Response Times" under [Extended Diagnostics](Extended-Diagnostics) and send your diagnostics download. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
+Zigbee2MQTT is timed, since 0.31.9 ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHome, Tasmota and Motion Blinds, and since 0.31.10 Lutron Caséta, each checked on a tester's house. Device Sentinel can also follow commands on Shelly, but it stays switched off until it is checked on a house that runs it. If you run Shelly, you can help switch it on: turn on Enable Extended Diagnostics, tick "Response Times" under [Extended Diagnostics](Extended-Diagnostics) and send your diagnostics download. [Become a contributor tester](https://github.com/TheThinkingHome/device_sentinel/discussions/43).
 
 On Zigbee2MQTT and Tasmota, Device Sentinel hears the command leave Home Assistant, so the time the network takes can be told apart from the time Home Assistant takes. On the others it times the whole trip, from the command to the device's answer.
 
 A few Z-Wave commands are not timed, because Home Assistant shows the new state the moment it sends them, before the device answers:
 
 - a light turned on without a brightness,
+- a fan turned on without a speed,
 - a garage door's warning signal switch.
 
 A Z-Wave device that sleeps between check-ins is not timed either: it carries out a command only when it wakes, which can be hours later.
+
+A Matter lock is timed to when it reports locked, unlocked or open. Home Assistant shows a Matter lock locking or unlocking the moment it sends the command, so that is not the lock's answer.
 
 ZHA is given 2 minutes to answer, since it tries a command three times.
 

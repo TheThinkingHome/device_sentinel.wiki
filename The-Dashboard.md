@@ -21,6 +21,8 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 
 Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
 
+The page shows the figures as they were when you opened it or pressed Refresh, so nothing moves while you read. When Device Sentinel has something new, Refresh reads "Refresh: new data". To keep the page up to date by itself, press Refresh twice quickly: it reads "Live" with a green dot, and the page reads again when something changes, at most every 5 seconds. Press it once to stop. Live stops when you leave the dashboard or go back to an earlier day of the Daily Brief, and it waits while you type in a box on the page.
+
 ## What's New
 
 After each update, a What's New tab appears after Recommendations, with the version you installed beside its name. A new install shows a welcome instead. The page looks the same each time: two columns that fill the screen, with that update's words in them. A box with more than fits scrolls inside, and "More ▾" at its foot says there is more.
@@ -41,9 +43,11 @@ A note beside Print says what happened, such as "Sent to 2 targets." or "Reports
 
 ## Settings
 
-The settings you change most, on the dashboard, under six headings: Notifications and Daily Brief, Exclusions and Muting, Low Battery, Wi-Fi, Advanced and Extended Diagnostics. Click a heading to open it. Every mute list is under Exclusions and Muting, each under its own name.
+The settings you change most, on the dashboard, under six headings: Notifications and Daily Brief, Exclusions and Muting, Low Battery, Wi-Fi, Advanced and Extended Diagnostics. Click a heading to open it. Every mute list is under Exclusions and Muting, each under its own name, with what Configure says about it, such as what excluding a device deletes.
 
-Press any Save to save every change on the page. A heading with a change you haven't saved says "Not saved yet". If a setting can't be saved, such as an email address typed as a priority target, its heading opens and says why, what you typed stays, and every other change is saved.
+When you change a setting, its heading says "Not saved yet" and Save turns to the dashboard's colour. Press any Save to save every change you made on the page. Save reads "Saving…" while it works, then the page says "Saved.". If a setting can't be saved, such as an email address typed as a priority target, its heading opens and says why, what you typed stays, and every other change is saved.
+
+The Wi-Fi heading offers the networks Device Sentinel heard at its last check. Configure's Wi-Fi screen lists the networks your server can hear right now.
 
 These are the same settings as Configure, under Settings, Devices & services, Device Sentinel, and changing one in either place changes it in both. The fine tuning stays in Configure: the freeze and signal trend settings, Storage Write Interval, Repeat Offender Threshold, Wi-Fi Confirmation Delay, Keep Settings After Removal and the Data Trim tool. The page links to Configure.
 

@@ -36,7 +36,7 @@ Fires when a problem leaves the list because the device is no longer watched: ex
 
 ### `device_sentinel_upstream_down` and `device_sentinel_upstream_restored`
 
-One event for a broker, bridge, [Wi-Fi](WiFi) network or integration going down, instead of seventy device faults, and one when it comes back. Both carry `kind` (`broker`, `bridge`, `wifi` or `integration`), `name`, `since` and `devices` (how many sit behind it). The restored event adds `for_seconds`.
+One event for a broker, bridge, [Wi-Fi](WiFi) network or integration going down, instead of seventy device faults, and one when it comes back. Both carry `kind` (`broker`, `bridge`, `wifi` or `integration`), `name`, `since`, `devices` (how many sit behind it) and, since 0.31.11, `device_ids`: the devices behind it, so an automation can act on each one. A device behind an outage gets no fault event of its own, so this list is the only way to know which devices it covers. The restored event names the same devices as its down, and adds `for_seconds`.
 
 ## Daily Brief Event
 

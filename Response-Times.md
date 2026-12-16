@@ -46,11 +46,12 @@ Zigbee2MQTT is timed, since 0.31.9 ZHA, Z-Wave, Matter (Thread and Wi-Fi), ESPHo
 
 On Zigbee2MQTT and Tasmota, Device Sentinel hears the command leave Home Assistant, so the time the network takes can be told apart from the time Home Assistant takes. On the others it times the whole trip, from the command to the device's answer.
 
-A few Z-Wave commands are not timed, because Home Assistant shows the new state the moment it sends them, before the device answers:
+A few Z-Wave commands are not timed, because Home Assistant shows the new state before the device answers:
 
 - a light turned on without a brightness,
 - a fan turned on without a speed,
-- a garage door's warning signal switch.
+- a garage door's warning signal switch,
+- a blind or shade sent to open, close or a position, which shows as opening or closing once the Z-Wave controller takes the command. Its tilt is timed, and so is a garage door, which reports its own opening.
 
 A Z-Wave device that sleeps between check-ins is not timed either: it carries out a command only when it wakes, which can be hours later.
 

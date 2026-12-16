@@ -15,7 +15,7 @@ On a mini PC with an SSD, keep the defaults.
 
 - **"Dashboard: Simple or Advanced":** which view the dashboard opens in. Simple shows what is broken and what to do; Advanced adds trends, charts and setup. The switch at the top of the dashboard sets it too.
 - **"Show What's New After an Update":** on by default. Off, the dashboard's [What's New](The-Dashboard#whats-new) tab never appears.
-- **"Measure Response Times":** on by default. Off, Device Sentinel stops timing how long Zigbee2MQTT devices take to carry out commands, and sends no `device_sentinel_response` events. See [Response Times](Response-Times).
+- **"Measure Response Times":** on by default. Off, Device Sentinel stops timing how long devices take to carry out commands, on any network, and sends no `device_sentinel_response` events. See [Response Times](Response-Times).
 - **"Repeat Offender Threshold":** how many unexplained failures in a week put a device under Repeat Offenders in the [Daily Brief](The-Daily-Brief) (2 by default).
 - **"How Much History to Keep":** how far back each device's daily record goes, from 30 to 360 days (180 by default). Lowering it takes effect at midnight, so you can undo a mistake.
 - **"Maintenance Window in Minutes":** how long [Maintenance Mode](Maintenance-Mode) lasts once pressed (10 by default).

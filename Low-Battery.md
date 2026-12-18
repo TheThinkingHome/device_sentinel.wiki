@@ -50,12 +50,18 @@ Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT rea
 
 ![A door sensor's page: battery 100% on a 3 V lithium cell at 3.005 V, last report at link quality 168, last seen at 1:30 PM](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Device%20Detail%20-%20Door%20Laundry%20Reporting.png)
 
-"Days Till Low Warning" (30 days by default) warns you when a battery is expected to reach your threshold within that many days. Once a battery reads at or under three times its threshold (30% for alkaline, 60% for lithium and rechargeable at the defaults) and has four weeks of readings, it reads one of two ways:
+"Days Till Low Warning" (30 days by default) warns you when a battery is expected to reach your threshold within that many days. Once a battery reads at or under three times its threshold (30% for alkaline, 60% for lithium and rechargeable at the defaults) and has four weeks of readings, Device Sentinel reads it from the smoothed line on its chart, which runs through the middle of the daily readings. It says everything it finds, together:
 
-- **Battery decay is accelerating:** its charge drops faster each week. It goes on the [Problem List](The-Problem-List) and to your phone, like a low battery, and your phone tells you when the decay has slowed.
-- **Charge falling at a steady pace:** its charge drops about the same each week. It is listed under Batteries to Watch in the Daily Brief and under Other Cells on Battery Trends, with no alert.
+- **Falling, speeding up:** the line fell at least half as fast again over the last two weeks as over the last four. It goes on the [Problem List](The-Problem-List) and to your phone, like a low battery, and your phone tells you when it is no longer speeding up.
+- **Falling:** the line falls at least half a point a week. It is listed under Batteries to Watch in the Daily Brief and under Other Devices on Battery Trends, with no alert.
+- **Level:** the line falls less than half a point a week. It is never warned about.
+- **Below the threshold:** a battery under its threshold leads with it, such as "Below the threshold, falling and speeding up" or "Below the threshold but level".
 
-The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks". A battery holding its charge is never warned about.
+The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks", from the faster of the line's two-week and four-week falls, so it errs early. It starts where the line ends, not at today's reading, which can sit high one day and at 0% the next. The near end comes in as the readings swing wider around the line.
+
+A battery near its end swings wider: it holds its charge at rest and sags each time the device is active. When the swing is at least a fifth of the level and wider than eight weeks before, the device's page says so, for example: "Battery charge is below the 10% threshold and falling, about 2.1 points a week and speeding up. Its readings swing about 3 points from average, up from about 1 point eight weeks ago. A battery near its end does this: it holds its charge at rest but sags each time the device is active. Expected empty in about 1 to 3 weeks." The Problem List adds "Its readings swing widely."
+
+A battery is empty only when its device stops reporting. A reading of 0% on a busy day is a sag, and the forecast carries on. Each forecast is kept and checked, in Advanced under Earlier Forecasts, against the day the device stopped reporting or the day you replaced the battery, whatever its level.
 
 ![A door sensor's battery over 132 days: falling about 1.5 points a week, now under its 15% threshold, with about 5 to 7 weeks left](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Chart%20-%20Below%20Threshold.png)
 
@@ -71,9 +77,9 @@ A rechargeable battery doesn't ask. When a device you've set as Rechargeable, or
 
 ## Where You See It
 
-Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery below its threshold, accelerating, or with its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. The rest are under Other Cells at the bottom: press Show to open it. A cell there above three times its threshold reads, for example, "above 60%", since forecasts start below that.
+Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery that crossed its threshold, is falling and speeding up, or has its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. STATE says everything found, such as "Below the threshold, falling and speeding up". The rest are under Other Devices at the bottom: press Show to open it. A device there above three times its threshold reads, for example, "Above 60%", since forecasts start below that. Devices by State of Charge, at the top, counts how many devices sit in each ten percent band.
 
-For a low battery, TIME LEFT says what to expect: "empty" at 0%, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device that is unavailable shows nothing there. Each cell that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
+For a low battery, TIME LEFT says what to expect: "empty" at 0%, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device that is unavailable shows nothing there. Each device that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
 
 ## Mute a Battery
 

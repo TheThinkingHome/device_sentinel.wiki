@@ -97,9 +97,9 @@ A battery that needs you is one of three things:
 
 - **Low:** it reached its type's threshold, 10% for alkaline, 20% for lithium, other and rechargeable by default, and has not been replaced or recharged since.
 - **Voltage falling:** a 3 V lithium cell's voltage is under 2.9 V, so it is near its end whatever its percentage shows. This is what the "Battery: falling" sensor counts.
-- **Decay accelerating:** its charge drops faster each week, so you hear before it reaches your threshold.
+- **Falling, speeding up:** its charge fell faster over the last two weeks than over the last four, so you hear before it reaches your threshold.
 
-A battery falling at a steady pace is listed under Batteries to Watch in the Daily Brief and on Battery Trends, with no alert. See [Low Battery](Low-Battery).
+A battery that is falling but not speeding up is listed under Batteries to Watch in the Daily Brief and on Battery Trends, with no alert. See [Low Battery](Low-Battery).
 
 ### 11. Where Does a Device's Battery Type Come From?
 

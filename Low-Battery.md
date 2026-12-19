@@ -59,9 +59,11 @@ Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT rea
 
 The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks", from the faster of the line's two-week and four-week falls, so it errs early. It starts where the line ends, not at today's reading, which can sit high one day and at 0% the next. The near end comes in as the readings swing wider around the line.
 
+Each point on a device's Battery chart is that day's highest reading, and today's point is its highest so far. Beside the chart, "today: high 8%, low 0%, now 8%" gives today's highest, lowest and current reading. Battery Trends and the device's battery card show today's range under the level, such as "today 0 to 8%". At midnight, last night's level stands in for the new day until the battery reports a new level or voltage; from that report, today's high and low start fresh.
+
 A battery near its end swings wider: it holds its charge at rest and sags each time the device is active. When the swing is at least a fifth of the level and wider than eight weeks before, the device's page says so, for example: "Battery charge is below the 10% threshold and falling, about 2.1 points a week and speeding up. Its readings swing about 3 points from average, up from about 1 point eight weeks ago. A battery near its end does this: it holds its charge at rest but sags each time the device is active. Expected empty in about 1 to 3 weeks." The Problem List adds "Its readings swing widely."
 
-A battery is empty only when its device stops reporting. A reading of 0% on a busy day is a sag, and the forecast carries on. Each forecast is kept and checked, in Advanced under Earlier Forecasts, against the day the device stopped reporting or the day you replaced the battery, whatever its level.
+A battery is taken as empty only when its device has stopped reporting for two days or more. A reading of 0% on a busy day is a sag, and the forecast carries on. When you change the battery, "empty" clears as soon as the device reports again. Each forecast is kept and checked, in Advanced under Earlier Forecasts, against the day the device stopped reporting or the day you replaced the battery, whatever its level.
 
 ![A door sensor's battery over 132 days: falling about 1.5 points a week, now under its 15% threshold, with about 5 to 7 weeks left](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/Battery%20Chart%20-%20Below%20Threshold.png)
 
@@ -79,7 +81,7 @@ A rechargeable battery doesn't ask. When a device you've set as Rechargeable, or
 
 Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery that crossed its threshold, is falling and speeding up, or has its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. STATE says everything found, such as "Below the threshold, falling and speeding up". The rest are under Other Devices at the bottom: press Show to open it. A device there above three times its threshold reads, for example, "Above 60%", since forecasts start below that. Devices by State of Charge, at the top, counts how many devices sit in each ten percent band.
 
-For a low battery, TIME LEFT says what to expect: "empty" at 0%, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device that is unavailable shows nothing there. Each device that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
+For a low battery, TIME LEFT says what to expect: "empty" once its device has stopped reporting for two days or more, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device unavailable for less than two days shows nothing there. Each device that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
 
 ## Mute a Battery
 

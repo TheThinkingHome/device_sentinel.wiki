@@ -11,12 +11,12 @@ Times and dates follow your own Home Assistant profile, under Localization: a 12
 ## The Tabs
 
 - **Daily Brief:** today's [Problem List](The-Problem-List) and what happened, for any of the last fourteen days. Tick a problem to acknowledge it, or mute it from the button beside it.
-- **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)).
+- **Battery Trends:** which batteries are low, which are falling, and how long each has left ([Low Battery](Low-Battery)). When Device Sentinel sees a battery that may have been changed, it asks at the top of this tab until it is sure, and the tab shows how many questions are open, such as "Battery Trends (1)".
 - **Signal Trends:** in Advanced, which radio links are weaker than their own normal ([Signal Strength](Signal-Strength)).
 - **Integrations:** each integration, with its device count, what is wrong, and buttons to exclude or mute it ([Exclusions and Muting](Exclusions-and-Muting)). Integrations that only offer services, with no devices, are gathered under "Integrations with nothing to watch": press Show to see them.
 - **Networks:** each network your devices use, such as Zigbee2MQTT, Z-Wave, Wi-Fi or a [Lutron](Lutron-Caseta) or [Lightwave](Lightwave) hub, and whether it is running. A chart shows the [radio channels](Radio-Channels) around your server. If your server could watch your Wi-Fi and doesn't yet, a closed "Watch your Wi-Fi" section below the list shows how.
 - **Devices:** all the devices Device Sentinel found. The chips at the top filter them: problems, muted, excluded.
-- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, confirming a new battery, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it. The tab opens on "Open", the cards you haven't acknowledged; "Closed" shows the ones you have, and "All" shows both. Each chip shows its count, and the tab's own count is the open cards. A new install gets them in steps over its first 14 days, so the first visit is not a long list: see [Installation and Setup](Installation-and-Setup#turn-on-the-sensors-it-needs).
+- **Recommendations:** cards that prevent a missed or false alarm, such as turning on a switched-off Last Seen sensor, setting a device's type, or updating devices that are behind on firmware. Tick a card's Acknowledged box if you'd rather not act on it. The tab opens on "Open", the cards you haven't acknowledged; "Closed" shows the ones you have, and "All" shows both. Each chip shows its count, and the tab's own count is the open cards. A new install gets them in steps over its first 14 days, so the first visit is not a long list: see [Installation and Setup](Installation-and-Setup#turn-on-the-sensors-it-needs).
 - **What's New:** after an update, what changed since the version you last read about, one line per release, with any breaking change first. It is also where you report a problem, suggest a feature, ask a question or share your house's data with the developers. See [What's New](#whats-new) below.
 
 Click any device or integration name to open its page. The buttons at the top are Refresh, [Start Maintenance Mode](Maintenance-Mode), Active Recommendations and the Simple or Advanced switch. Print and the ⋮ menu are at the top right.
@@ -60,7 +60,7 @@ Everything about one device, and the buttons to fix it.
 - **Status and the bar:** whether it's reporting, frozen, unavailable or never reported. The bar is green while all is normal, yellow when the device is quieter than usual, red when frozen, and gray when unavailable or muted.
 - **Type, area and power:** "Not Set" means nobody has set it. Click it to set it. A battery type covers each device of the same model, so a low battery warning can name the battery to buy. With 8 or more areas or labels to choose from, a search box sits above the list: type part of a name and press Enter to pick the first match.
 - **Notes:** your own words about the device, such as when you installed it.
-- **Battery last replaced:** confirm, change or cancel a new battery Device Sentinel noticed.
+- **Battery last replaced:** the day the battery was last changed. Change it with the pencil. When Device Sentinel sees a battery that may have been changed, it asks at the top of the Battery card until it is sure.
 - **Mutes:** "Mute freeze", "Mute unavailable", "Mute battery", "Mute signal" and "Mute everything".
 - **After a restart:** how this model is read after Home Assistant restarts ([After a Restart](After-a-Restart)).
 - **Previous and Next:** step through the list you came from.

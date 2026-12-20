@@ -79,7 +79,7 @@ A battery's level is influenced by temperature and load. As temperature decrease
 
 Device Sentinel asks about each change it sees, at the top of Battery Trends, and the tab reads "Battery Trends (1)". The same question shows at the top of the Battery card on the device's page: "Was this battery changed?", with "Yes, I changed it" and "No". Yes restarts its battery history. No leaves its history as it was. A rechargeable battery is asked "Was this battery charged?".
 
-The question goes on its own as soon as there is proof: a Zigbee2MQTT device starting up again as its battery goes back in, a jump in its voltage, or the device coming back from an outage at a higher level. ZHA, Z-Wave and Matter devices don't tell Home Assistant when they restart this way. Below 85%, a new level that holds for two whole days is counted too, unless another device of the same model rose the same day, as an update to how a model reports its battery can make them all do. A level that falls back to where it was ends the question.
+The question goes on its own as soon as there is proof: a Zigbee2MQTT device starting up again as its battery goes back in, a jump in its voltage, or the device coming back from an outage at a higher level. ZHA, Z-Wave and Matter devices don't tell Home Assistant when they restart this way. Below 85%, a new level that holds for two whole days is counted too, unless another device of the same model rose the same day, as an update to how a model reports its battery can make them all do. A rise on a day the device's firmware or Zigbee2MQTT was updated stays a question, since an update can change how the level is worked out and restarts the device. A level that falls back to where it was ends the question.
 
 ## Where You See It
 

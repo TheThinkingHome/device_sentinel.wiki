@@ -18,7 +18,7 @@ Some devices stop working long before their battery reads low. A door lock's mot
 
 The battery is judged again as soon as you save. Raise the threshold above today's level and it reads low straight away; lower it under a low battery's level and it clears. Simple shows the row only for a device with its own threshold.
 
-A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, or when you confirm or enter the replacement date on the device's page. Lower a threshold, for a type or for one device, or set a type with a lower one, and a battery above the new line clears at once.
+A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, when it finds the new battery, or when you answer Yes or enter the replacement date on the device's page. Lower a threshold, for a type or for one device, or set a type with a lower one, and a battery above the new line clears at once.
 
 The Problem List says when the battery crossed its threshold and what to do, for example "Door 2nd Bedroom: battery 13.5%, crossed the threshold on Nov 24, replace or recharge". On Battery Trends it is listed as "crossed the threshold".
 
@@ -54,8 +54,8 @@ Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT rea
 
 - **Falling, speeding up:** the line fell at least half as fast again over the last two weeks as over the last four. It goes on the [Problem List](The-Problem-List) and to your phone, like a low battery, and your phone tells you when it is no longer speeding up.
 - **Falling:** the line falls at least half a point a week. It is listed under Batteries to Watch in the Daily Brief and under Other Devices on Battery Trends, with no alert.
-- **Level:** the line falls less than half a point a week. It is never warned about.
-- **Below the threshold:** a battery under its threshold leads with it, such as "Below the threshold, falling and speeding up" or "Below the threshold but level".
+- **Stable:** the line falls less than half a point a week. It is never warned about.
+- **Below the threshold:** a battery under its threshold leads with it, such as "Below the threshold, falling and speeding up" or "Below the threshold but stable".
 
 The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks", from the faster of the line's two-week and four-week falls, so it errs early. It starts where the line ends, not at today's reading, which can sit high one day and at 0% the next. The near end comes in as the readings swing wider around the line.
 
@@ -71,15 +71,21 @@ A battery is taken as empty only when its device has stopped reporting for two d
 
 A low battery names the battery, such as "2× CR2032", on the Problem List, on the dashboard and in the Daily Brief. If a device's battery isn't known, or is wrong, set it with the pencil on the device's page. What you set covers all devices of the same model.
 
-## Confirm a New Battery
+## A New or Charged Battery
 
-When a battery's level jumps up, Device Sentinel knows you changed it and starts its forecast again. The device's page shows the date under "Battery Last Replaced" and asks you to confirm it, change it or cancel it. The Recommendations tab lists each one waiting.
+When you change or charge a battery, Device Sentinel starts its forecast again from that day. The device's page shows the date under "Battery Last Replaced", or "Battery Last Charged" for a device you've set as Rechargeable or one with a rechargeable battery type such as an 18650, an LIR cell or NiMH. If the date is wrong, change it with the pencil.
 
-A rechargeable battery doesn't ask. When a device you've set as Rechargeable, or one with a rechargeable battery type such as an 18650, an LIR cell or NiMH, is charged, its page shows the date under "Battery Last Charged", and nothing waits for you. If the date is wrong, change it with the pencil.
+A battery's level is influenced by temperature and load. As temperature decreases, so does a battery's capacity, and as load is applied and removed, such as cycling the deadbolt of a smart lock, voltage drops and rises again. Device Sentinel counts a battery as changed or charged when its daily low and daily high both rise significantly together, and the end charge state remains stable. The lower the original charge, the larger that rise and the more certain the result. A battery changed or charged that was originally near or above 85% cannot be distinguished from a battery's normal movement, so Device Sentinel needs proof: the device restarting with a higher level, a jump in its voltage, or your confirmation.
+
+Device Sentinel asks about each change it sees, at the top of Battery Trends, and the tab reads "Battery Trends (1)". The same question shows at the top of the Battery card on the device's page: "Was this battery changed?", with "Yes, I changed it" and "No". Yes restarts its battery history. No leaves its history as it was. A rechargeable battery is asked "Was this battery charged?".
+
+The question goes on its own as soon as there is proof: a Zigbee2MQTT device starting up again as its battery goes back in, a jump in its voltage, or the device coming back from an outage at a higher level. ZHA, Z-Wave and Matter devices don't tell Home Assistant when they restart this way. Below 85%, a new level that holds for two whole days is counted too, unless another device of the same model rose the same day, as an update to how a model reports its battery can make them all do. A level that falls back to where it was ends the question.
 
 ## Where You See It
 
-Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends lists each battery that crossed its threshold, is falling and speeding up, or has its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. STATE says everything found, such as "Below the threshold, falling and speeding up". The rest are under Other Devices at the bottom: press Show to open it. A device there above three times its threshold reads, for example, "Above 60%", since forecasts start below that. Devices by State of Charge, at the top, counts how many devices sit in each ten percent band.
+Low batteries show on the Problem List, on each device's page, in the [Daily Brief](The-Daily-Brief) and on the dashboard's Battery Trends tab. Battery Trends opens with any battery Device Sentinel is asking you about, then lists each battery that crossed its threshold, is falling and speeding up, or has its voltage falling under Batteries With Problems, worst first, with chips to show one kind at a time. STATE says everything found, such as "Below the threshold, falling and speeding up". The rest are under Other Devices at the bottom: press Show to open it. A device there above three times its threshold reads, for example, "Above 60%", since forecasts start below that. Below it, a device holding its charge reads "Stable", one that reports its level in large steps reads "Coarse, not judged", and one without four weeks of readings reads "Learning". Devices by State of Charge, at the top, counts how many devices sit in each ten percent band.
+
+On a device's page, the Battery card shows the average of each of the last five weeks, with the dates under each week, such as "Dec 13–19", and how far it fell, or "stable". On a phone the weeks are listed as rows, newest first.
 
 For a low battery, TIME LEFT says what to expect: "empty" once its device has stopped reporting for two days or more, "learning" in its first four weeks, the forecast while its charge is falling, and "not falling" while it holds. A device unavailable for less than two days shows nothing there. Each device that reports a level is counted, new ones too. On a new install, Battery Trends says the day forecasts begin: a battery needs four weeks of readings first. A battery already at or under your threshold is reported from day one.
 

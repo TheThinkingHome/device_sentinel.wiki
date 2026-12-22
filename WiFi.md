@@ -55,6 +55,10 @@ Most mini PCs and Raspberry Pis have one built in; Home Assistant Green and many
 
 Plugged in, it appears beside any built-in adapter under its own name. Device Sentinel uses the one connected to a network.
 
+## When the Adapter Isn't in Use
+
+If your server's Wi-Fi adapter is turned off, not connected or missing, or no network is chosen, the Networks tab asks you at its top and reads "Networks (1)". Until then, Device Sentinel judges Wi-Fi outages from the devices leaving your router. A power cut that turns off many of your Wi-Fi devices at once can then look like a Wi-Fi outage, even while your access points stay up. Press Yes to go to the setting that fixes it. Press No if you'd rather go without, and the question folds to one line.
+
 ## A Router Integration Helps
 
 With a router integration in Home Assistant, Device Sentinel also matches your devices to the router's list of clients, so devices that dropped just before the outage are counted in it too. Without a Wi-Fi adapter, as on most Docker installs, the router alone can still catch an outage. UniFi, TP-Link Omada and the TP-Link Router integration are known to work.

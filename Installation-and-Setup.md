@@ -33,7 +33,7 @@ From about day 7, a device that stays quiet much longer than usual is reported a
 Device Sentinel detects as much as it can on its own, but a few details from you help it work more accurately in your home. To keep setup easy, the Recommendations tab walks you through it one step at a time over the first two weeks. A card at the top of the tab shows the step you're on:
 
 1. **Day 1:** turn on the sensors Home Assistant switched off.
-2. **Day 1, once step 1 is done:** choose your Wi-Fi network, if your server has a Wi-Fi adapter.
+2. **Day 1, once step 1 is done:** answer the Wi-Fi adapter question at the top of the Networks tab, so Device Sentinel can hear your Wi-Fi.
 3. **Day 3:** exclude the integrations that aren't hardware.
 4. **Day 7:** set each device's battery or power source.
 5. **Day 14:** your missing device types, areas and names, for easier sorting and better descriptions in alerts and recommendations.

@@ -39,7 +39,7 @@ In Device Sentinel's Wi-Fi settings:
 
 Your server listens for the network the way a phone lists Wi-Fi names, so any router works.
 
-Each network you pick is judged on its own, and only from scans where your server's radio was listening. A scan that hears nothing at all, while your server has heard a neighbour's network in the last day, means the radio wasn't listening, not that your network went down. If the adapter has no network set up or is unplugged, or its scans stop counting for 5 minutes, your router integration (below) catches an outage instead, until the radio is heard again.
+Each network you pick is judged on its own, and only from scans where your server's radio was listening. A scan that hears nothing at all, while your server has heard a neighbour's network in the last day, means the radio wasn't listening, not that your network went down. If the adapter is unplugged or hears no networks at all, your router integration (below) catches an outage instead, until the adapter hears networks again.
 
 ### No Wi-Fi Adapter?
 
@@ -57,7 +57,7 @@ Plugged in, it appears beside any built-in adapter under its own name. Device Se
 
 ## When the Adapter Isn't in Use
 
-If your server's Wi-Fi adapter has no Wi-Fi network set up, is not connected or is missing, or no network is chosen, the Networks tab asks you at its top and reads "Networks (1)". Until then, Device Sentinel judges Wi-Fi outages from the devices leaving your router. A power cut that turns off many of your Wi-Fi devices at once can then look like a Wi-Fi outage, even while your access points stay up. Press Yes to go to the setting that fixes it. Press No if you'd rather go without, and the question folds to one line.
+If your server's Wi-Fi adapter isn't connected and hears no networks, or is missing, or no network is chosen, the Networks tab asks you at its top and reads "Networks (1)". Until then, Device Sentinel judges Wi-Fi outages from the devices leaving your router. A power cut that turns off many of your Wi-Fi devices at once can then look like a Wi-Fi outage, even while your access points stay up. Press Yes to go to the setting that fixes it. Press No if you'd rather go without, and the question folds to one line.
 
 ## A Router Integration Helps
 

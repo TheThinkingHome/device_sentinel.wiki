@@ -8,7 +8,11 @@ During an outage you get one line on the [Problem List](The-Problem-List), such 
 
 ## Set It Up
 
-Your server needs a Wi-Fi adapter connected to a network. Turned on is not enough. In Home Assistant:
+Your server needs a Wi-Fi adapter to be able to monitor your devices' IoT network. The Networks tab asks you one question at a time until it is set up:
+
+<img alt="Setting up Wi-Fi: add an adapter, connect it, choose the same network, done" src="https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/wifi_setup_flowchart.svg" width="640">
+
+To connect the adapter, in Home Assistant:
 
 1. Open Settings, System, Network, and choose your Wi-Fi interface, often named wlo1 or wlan0.
 
@@ -18,26 +22,26 @@ Your server needs a Wi-Fi adapter connected to a network. Turned on is not enoug
 
    ![The Wi-Fi row, marked](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%202%20Open%20Wi-Fi.png)
 
-3. Press Search networks, choose one of your networks and enter its password. It doesn't have to be the one your devices use: Device Sentinel watches the network you choose in step 5.
+3. Press Search networks, choose the network to connect to and enter its password. We recommend the network your IoT devices use, because a scan can miss a network the adapter isn't connected to. If you have only one Wi-Fi network, choose that one.
 
    ![Search networks, marked, with the networks it found](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%203%20Search%20Networks.png)
 
-4. Choose Static for its address, and press Save. Be sure that your wired network also uses Static.
+4. Choose Automatic for its address, and press Save. Nothing uses this address, so it doesn't matter if your router changes it. Leave your wired network as it is.
 
-   ![Static and Save, marked](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%204%20Set%20a%20Static%20Address.png)
-
-5. Then choose your network in Device Sentinel's settings, under Wi-Fi.
+5. Then choose the same network in Device Sentinel's settings, under Wi-Fi. When both are the same, Device Sentinel knows your network is up because it is connected to it.
 
    ![The network chosen under Your IoT Wi-Fi Networks, and Submit, marked](https://raw.githubusercontent.com/TheThinkingHome/device_sentinel/main/docs/images/HA%20Network%20-%20Step%205%20Choose%20the%20Network%20in%20Device%20Sentinel.png)
 
-If your networks are kept apart, for example on VLANs, join one you're happy for Home Assistant to be on.
+While the adapter is connected to your IoT network, Device Sentinel knows that network is up, even when a scan misses it. If you can't connect to it, for example because your networks are kept apart on VLANs, another of your networks will do, but it is less reliable.
+
+If something else in Home Assistant stops working after you connect the adapter, press "Reset configuration" on the adapter's tab, then Save. Be sure you are on the adapter's tab and not your wired network's.
 
 In Device Sentinel's Wi-Fi settings:
 
-1. Pick your devices' network under "Your IoT Wi-Fi Networks". If you pick more than one, any of them going down counts as an outage.
-2. Leave "Confirmation Delay" at 60 seconds unless your router takes longer to reboot.
+1. Under "Your IoT Wi-Fi Networks", choose the network most of your IoT devices use, the same one your adapter is connected to. If you choose more than one, any of them going down counts as an outage.
+2. Leave "Confirmation Delay" at 120 seconds unless your router takes longer than two minutes to reboot.
 
-Your server listens for the network the way a phone lists Wi-Fi names, so any router works.
+Your server listens for the network the way a phone lists Wi-Fi names, so any router works. A phone's list can miss a network that is up, and so can your server's. That is why Device Sentinel also listens to your Wi-Fi devices. Each time one of them reports, the wait before an outage starts again. Devices that Home Assistant talks to directly on your network, such as Shelly, ESPHome and Tasmota devices, are the ones that count.
 
 Each network you pick is judged on its own, and only from scans where your server's radio was listening. A scan that hears nothing at all, while your server has heard a neighbour's network in the last day, means the radio wasn't listening, not that your network went down. If the adapter is unplugged or hears no networks at all, your router integration (below) catches an outage instead, until the adapter hears networks again.
 
@@ -55,9 +59,13 @@ Most mini PCs and Raspberry Pis have one built in; Home Assistant Green and many
 
 Plugged in, it appears beside any built-in adapter under its own name. Device Sentinel uses the one connected to a network.
 
-## When the Adapter Isn't in Use
+## When the Networks Tab Asks
 
-If your server's Wi-Fi adapter isn't connected and hears no networks, or is missing, or no network is chosen, the Networks tab asks you at its top and reads "Networks (1)". Until then, Device Sentinel judges Wi-Fi outages from the devices leaving your router. A power cut that turns off many of your Wi-Fi devices at once can then look like a Wi-Fi outage, even while your access points stay up. Press Yes to go to the setting that fixes it. Press No if you'd rather go without, and the question folds to one line.
+While something is left to set up, the Networks tab asks at its top and reads "Networks (1)". Until it is set up, Device Sentinel may have only your router to judge a Wi-Fi outage by. A power cut that turns off many of your Wi-Fi devices at once can then look like a Wi-Fi outage, even while your access points stay up.
+
+Press Yes to go to the setting that fixes it, or "Show me how" for the steps. Press No if you'd rather go without. No answers only that question, and when none is left the card folds to one line.
+
+If you keep your networks apart on purpose and your adapter can't connect to the one you chose, press No to "Connect to the Network Device Sentinel Watches?".
 
 ## A Router Integration Helps
 

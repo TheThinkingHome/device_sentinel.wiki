@@ -57,11 +57,15 @@ Many Aqara sensors on Zigbee2MQTT show 100% for the same reason: Zigbee2MQTT rea
 - **Stable:** the line falls less than half a point a week. It is never warned about.
 - **Below the threshold:** a battery under its threshold leads with it, such as "Below the threshold, falling and speeding up" or "Below the threshold but stable".
 
-The time left reads as a range, such as "reaches 10% in about 4 to 5 weeks", from the faster of the line's two-week and four-week falls, so it errs early. It starts where the line ends, not at today's reading, which can sit high one day and at 0% the next. The near end comes in as the readings swing wider around the line.
+The time left reads as a range, such as "reaches 10% in about 3 to 6 weeks". It errs early on purpose, because changing a battery a week too soon costs less than a dead sensor. It starts where the line ends, not at today's reading, which can sit high one day and at 0% the next.
+
+Once a battery is below its threshold, the range says when it will be empty, such as "empty in under a week to about 2 weeks". A worn battery dips each time its device is active, and the device stops when one of those dips goes too low, even if the battery usually reads 7%. The wider the dips, the sooner the range ends.
+
+Some batteries fall from 25% to almost nothing in two days, and no forecast sees that coming. Keep a spare set for the sensors that matter most.
 
 Each point on a device's Battery chart is that day's highest reading, and today's point is its highest so far. Beside the chart, "today: high 8%, low 0%, now 8%" gives today's highest, lowest and current reading. Battery Trends and the device's battery card show today's range under the level, such as "today 0 to 8%". At midnight, last night's level stands in for the new day until the battery reports a new level or voltage; from that report, today's high and low start fresh.
 
-A battery near its end swings wider: it holds its charge at rest and sags each time the device is active. When the swing is at least a fifth of the level and wider than eight weeks before, the device's page says so, for example: "Battery charge is below the 10% threshold and falling, about 2.1 points a week and speeding up. Its readings swing about 3 points from average, up from about 1 point eight weeks ago. A battery near its end does this: it holds its charge at rest but sags each time the device is active. Expected empty in about 1 to 3 weeks." The Problem List adds "Its readings swing widely."
+A battery near its end swings wider: it holds its charge at rest and sags each time the device is active. When the swing is at least a fifth of the level and wider than eight weeks before, the device's page says so, for example: "Battery charge is below the 10% threshold and falling, about 2.1 points a week and speeding up. Its readings swing about 3 points from average, up from about 1 point eight weeks ago. A battery near its end does this: it holds its charge at rest but sags each time the device is active. Expected empty in under a week to about 2 weeks." The Problem List adds "Its readings swing widely."
 
 A battery is taken as empty only when its device has stopped reporting for two days or more. A reading of 0% on a busy day is a sag, and the forecast carries on. When you change the battery, "empty" clears as soon as the device reports again. Each forecast is kept and checked, in Advanced under Earlier Forecasts, against the day the device stopped reporting or the day you replaced the battery, whatever its level.
 

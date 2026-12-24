@@ -161,7 +161,7 @@ A low battery stays reported until you replace or recharge it. A tired cell clim
 
 ### 24. A Device Keeps Dropping Out. How Do I Stop Hearing About It?
 
-A device that drops out and comes back quickly twice within 12 hours is listed once, as having short drop-outs, not once per drop. It leaves the list after 12 hours with no drop. The Signal mute silences it; the Unavailable mute does not. A device that keeps dropping out usually has a weak route to it rather than a dying radio, so check its signal and the router it connects through. See [Signal Strength](Signal-Strength).
+One device that keeps dropping out sends no alert. It is listed under Short Drop-Outs in the Daily Brief, and leaves after 12 hours with no drop. The Signal mute hides it there. You get an alert only when three devices have short drop-outs at once, because they probably share a cause. "Short Drop-Out Alert (Devices)" in Signal Strength sets that number; 0 turns the alert off. A device that keeps dropping out usually has a weak route to it rather than a dying radio, so check its signal and the router it connects through. See [Signal Strength](Signal-Strength).
 
 ### 25. I Acknowledged a Problem. Why Is It Still on the List?
 

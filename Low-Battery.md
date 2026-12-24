@@ -20,7 +20,7 @@ The battery is judged again as soon as you save. Raise the threshold above today
 
 A low battery stays low until you replace or recharge it. A tired cell climbs back a few points when it rests and then falls again, so a low battery at 13% no longer drops off the list and comes back a few days later. Device Sentinel clears it when the level climbs 25 points above its threshold, as a new cell does, when it finds the new battery, or when you answer Yes or enter the replacement date on the device's page. Lower a threshold, for a type or for one device, or set a type with a lower one, and a battery above the new line clears at once.
 
-The Problem List says when the battery crossed its threshold and what to do, for example "Door 2nd Bedroom: battery 13.5%, crossed the threshold on Nov 24, replace or recharge". On Battery Trends it is listed as "crossed the threshold".
+The Problem List shows "Low battery", with the level, the day it crossed its threshold, and the battery to buy: "Battery 13.5%. It crossed the threshold on Nov 24. Replace or recharge 2× AAA." Once the device has been silent for two days, it shows "Dead battery". On Battery Trends it is listed as "crossed the threshold".
 
 A low battery whose voltage is also under 2.9 V shows both, for example "battery 9%, 2.4 V".
 
@@ -77,7 +77,7 @@ A low battery names the battery, such as "2× CR2032", on the Problem List, on t
 
 ## A New or Charged Battery
 
-When you change or charge a battery, Device Sentinel starts its forecast again from that day. The device's page shows the date under "Battery Last Replaced", or "Battery Last Charged" for a device you've set as Rechargeable or one with a rechargeable battery type such as an 18650, an LIR cell or NiMH. If the date is wrong, change it with the pencil.
+When you change or charge a battery, Device Sentinel starts its forecast again from that day. The old battery's curve stays on the chart, and a green line labeled "Battery changed" marks the day on the Battery, Signal and Rhythm charts. The device's page shows the date under "Battery Last Replaced", or "Battery Last Charged" for a device you've set as Rechargeable or one with a rechargeable battery type such as an 18650, an LIR cell or NiMH. If the date is wrong, change it with the pencil.
 
 A battery's level is influenced by temperature and load. As temperature decreases, so does a battery's capacity, and as load is applied and removed, such as cycling the deadbolt of a smart lock, voltage drops and rises again. Device Sentinel counts a battery as changed or charged when its daily low and daily high both rise significantly together, and the end charge state remains stable. The lower the original charge, the larger that rise and the more certain the result. A battery changed or charged that was originally near or above 85% cannot be distinguished from a battery's normal movement, so Device Sentinel needs proof: the device restarting with a higher level, a jump in its voltage, or your confirmation.
 

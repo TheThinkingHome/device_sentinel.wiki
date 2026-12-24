@@ -1,6 +1,6 @@
 Let your automations fix a problem for you. Device Sentinel fires an event when a device breaks, when it recovers, when a broker, bridge, Wi-Fi network or integration goes down, and when a Daily Brief is sent. An automation can power-cycle a frozen sensor the moment it freezes, without checking sensor states each minute.
 
-The events follow the [Problem List](The-Problem-List): a device that drops off for a few seconds and comes straight back fires nothing, and a device with two problems fires one event carrying both.
+The events come with the [Problem List](The-Problem-List): a device that drops off for a few seconds and comes straight back fires nothing, and a device with two problems fires one event carrying both.
 
 ## Device Events
 
@@ -19,6 +19,8 @@ Fires when a device lands on the Problem List, and again when a new problem join
 | `signal_value` | With a signal problem. |
 
 The kinds, worst first: `unavailable`, `frozen`, `unknown`, `never_reported`, `low_battery`, `falling_battery`, `short_drop_outs`, `railed_signal`.
+
+`short_drop_outs` fires for each device that has short drop-outs, though one device with them is in the Daily Brief and not on the Problem List. Your phone isn't alerted for one device, so use this event if you want to be.
 
 ### `device_sentinel_recovered`
 

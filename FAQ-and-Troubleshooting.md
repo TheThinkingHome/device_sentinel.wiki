@@ -46,7 +46,7 @@ Quick answers to setup questions, and to things that look wrong but usually aren
 33. [I Found a Bug. What Do You Need?](#33-i-found-a-bug-what-do-you-need)
 34. [A Device Is Working but Still Listed After a Restart. Why?](#34-a-device-is-working-but-still-listed-after-a-restart-why)
 35. [Signal Trends and Battery Trends Are Empty on My New Install. Is It Broken?](#35-signal-trends-and-battery-trends-are-empty-on-my-new-install-is-it-broken)
-36. [A Firmware Update Card Lists Some of My Devices. Is That Right?](#36-a-firmware-update-card-lists-some-of-my-devices-is-that-right)
+36. [The Firmware and Software Updates Card Lists Some of My Devices. Is That Right?](#36-the-firmware-and-software-updates-card-lists-some-of-my-devices-is-that-right)
 
 ---
 
@@ -207,6 +207,8 @@ Its integration, or its make and model, is on the list of those that show cached
 
 No. A signal trend needs 21 days of readings from a device, and a battery forecast needs four weeks. Until then, each tab opens with a box saying the day its trends start. Signal Trends lists each device still learning, with the day its trend starts. A battery at or under your threshold is reported from the first day. Short drop-outs are reported once a device has a week of learned days.
 
-### 36. A Firmware Update Card Lists Some of My Devices. Is That Right?
+### 36. The Firmware and Software Updates Card Lists Some of My Devices. Is That Right?
 
-Device Sentinel calls a device behind only when Home Assistant offers it an update, or, when the device has no update check switched on, when other devices of the same make, model and hardware run a newer version. A mix of versions on devices that give no hardware version is never called behind, because one model name can hold different hardware, each on its own current firmware. If you are holding an update back on purpose, tick the row's Acknowledged box. See [The Dashboard](The-Dashboard).
+Device Sentinel calls a device behind only when Home Assistant offers it an update, or, when the device has no update check switched on, when other devices of the same make, model and hardware run a newer version. A mix of versions on devices that give no hardware version is never called behind, because one model name can hold different hardware, each on its own current firmware. A device with several updates waiting, such as a Synology and its packages, has a line for each one, by name.
+
+Home Assistant's own list of updates, under Settings, shows only the ones it can install for you, so an update can be on this card and not there. Install those from the device's own app or page. If you are holding an update back on purpose, tick the row's Acknowledged box. See [The Dashboard](The-Dashboard).

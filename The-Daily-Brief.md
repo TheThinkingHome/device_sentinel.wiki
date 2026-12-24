@@ -8,7 +8,9 @@ Times and dates follow the choices in the Home Assistant owner's profile, under 
 
 ## What It Tells You
 
-**Now.** A table of what needs your attention, by device name. Press Worst first to sort it by how serious each problem is. A battery problem names the battery to buy, such as "4× AA".
+**Now.** A table of what needs your attention. REASON gives the one thing wrong with each device, such as "Dead battery", and DETAILS gives the rest, with the battery to buy, such as "4× AA". On the dashboard this is the Problem List. Press REASON to put the most serious problems first.
+
+**Short Drop-Outs.** Devices that lost their connection for a few minutes and came back on their own, twice or more in 12 hours. If several are listed, look for something they have in common, such as a Zigbee router that was unplugged. See [Signal Strength](Signal-Strength).
 
 **Repeat Offenders.** Devices that keep failing for no clear reason, with the other devices that failed at the same moment. Failures that arrive together usually share a cause. "Repeat Offender Threshold" on the [Advanced](Advanced) screen sets how many failures in a week earn a place here.
 

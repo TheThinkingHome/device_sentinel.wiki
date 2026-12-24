@@ -4,7 +4,20 @@ It is a standard Home Assistant to-do list, so you can read it in the sidebar's 
 
 ## One Line per Device
 
-A device appears once, even when several things are wrong. A temperature sensor that is frozen with a dead battery is one line: the [freeze](Freeze-Detection) first, then the [battery](Low-Battery). A device with [short drop-outs](Signal-Strength) reads like "6 short drop-outs in the last 12 hours, each back within 21 minutes".
+A device appears once, even when several things are wrong. Each line starts with one reason, the most serious one, such as "Door 2nd Bedroom: Dead battery". Open the line for the details: when it stopped, its battery level, and which battery to buy.
+
+| Reason | What it means |
+|---|---|
+| Hub down, Network down | The hub or network the device depends on is out. Fix that first. |
+| Dead battery | The device has been silent for two days or more, and its [battery](Low-Battery) was low. |
+| Stopped reporting | The device went silent. See [Freeze Detection](Freeze-Detection). |
+| Unavailable | Home Assistant can't reach the device. |
+| Never reported | Device Sentinel has not heard from it since it first saw it. |
+| Low battery | The device works. Its battery is at or below your threshold. |
+| Battery falling | The device works. Its battery is dropping fast. |
+| Signal stuck | The device works. Its [signal](Signal-Strength) reading hasn't changed in three days. |
+
+On the dashboard, red means the device isn't working. Amber means it works and needs your attention.
 
 ## One Outage, One Line
 
@@ -13,7 +26,9 @@ When your MQTT broker stops or your Zigbee coordinator loses power, all the devi
 - "Zigbee2MQTT down: 74 of 74 total devices unavailable"
 - "Zigbee2MQTT recovering: 3 of the 74 devices that went down remain unavailable"
 
-The line clears when the devices are back. The same happens when your [Wi-Fi](WiFi) drops, and when a [Tado](Tado), [Lightwave](Lightwave) or [Lutron](Lutron-Caseta) hub goes down: "Hub down, 12 devices that it controls". After a Tado or Lightwave hub comes back, a device that hasn't reconnected yet reads "unavailable, its hub came back at 11:55; it may be slow to reconnect", with no alert for up to 30 minutes. A device that doesn't come back after the outage gets its own line: it's the most useful line on the list.
+The line clears when the devices are back. The same happens when your [Wi-Fi](WiFi) drops, and when a [Tado](Tado), [Lightwave](Lightwave) or [Lutron](Lutron-Caseta) hub goes down: the hub is listed as "Hub down", with how many devices it controls. After a Tado or Lightwave hub comes back, a device that hasn't reconnected yet says "Its hub came back at 11:55; it may be slow to reconnect", with no alert for up to 30 minutes. A device that doesn't come back after the outage gets its own line: it's the most useful line on the list.
+
+[Short drop-outs](Signal-Strength) are one line too. When three devices have them at the same time, they probably share a cause, so you get "Short drop-outs: 3 devices" and one alert.
 
 ## Tick a Problem to Acknowledge It
 

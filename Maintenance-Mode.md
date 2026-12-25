@@ -8,7 +8,7 @@ Press Maintenance Mode before you change a battery, re-pair a device or work on 
 
 It lasts 10 minutes, or what you set in "Maintenance Window in Minutes" on the [Advanced](Advanced) screen (5 to 60). The "Maintenance: ends" sensor shows when it closes.
 
-A device that fails while Maintenance Mode is on is still reported.
+A device that fails while Maintenance Mode is on is still reported. One that drops out for a moment and comes back, as when you move a plug, isn't counted as a [short drop-out](Signal-Strength).
 
 ## When You Don't Need It
 

@@ -20,8 +20,8 @@ A device's readings before a re-pair, or before your Zigbee network moved to ano
 
 ## What You'll Hear About
 
-- **Short drop-outs:** a device that disappears for a few minutes and comes back, twice or more in 12 hours. It is listed under Short Drop-Outs in [the Daily Brief](The-Daily-Brief), once Device Sentinel has learned the device, after about a week. Check its signal, its power, and the router it connects through. When three devices have them at once, you get one alert and one line on the [Problem List](The-Problem-List). Look for something they have in common: a Zigbee or Wi-Fi channel you changed, a router that was unplugged, or an access point that restarted. A device behind a hub, such as a Tado valve or a Lightwave socket, reports no signal, so it never has short drop-outs: its outages are listed as unavailable.
-- **A stuck reading:** a signal stuck at the very end of the scale for three days means the device stopped reporting its signal. It goes on the Problem List as "Signal stuck".
+- **Short drop-outs:** a device that disappears for a few minutes and comes back, twice or more in 12 hours. It is listed under Short Drop-Outs in [the Daily Brief](The-Daily-Brief), once Device Sentinel has learned the device, after about a week. Check its signal, its power, and the router it connects through. When three devices have them at once, you get one line on the [Problem List](The-Problem-List) and, a few minutes later, one alert. Look for something they have in common: a Zigbee or Wi-Fi channel you changed, a router that was unplugged, or an access point that restarted. A drop-out during an outage or [Maintenance Mode](Maintenance-Mode) isn't counted. A device that connects through a hub, such as a Tado valve or a Lightwave socket, reports no signal, so it never has short drop-outs: its outages are listed as unavailable.
+- **A railed signal:** a reading stuck at the very end of the scale for three days means the device stopped reporting its signal. It goes on the Problem List as "Signal railed".
 
 A weak day on its own raises no alert. You see it on Signal Trends and on the device's page, in Advanced view.
 

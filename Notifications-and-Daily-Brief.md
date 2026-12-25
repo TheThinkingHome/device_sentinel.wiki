@@ -22,6 +22,7 @@ Device Sentinel sends one alert for each kind of problem, titled with your House
 - A new problem makes a sound. A recovery arrives silently.
 - A problem that fixes itself within a few moments never reaches your phone.
 - When a bridge or broker stops, you get one alert naming it, not one per device.
+- When three or more devices of one integration become unavailable within a few minutes of each other, you get one alert naming the integration. Look at what they share, such as the integration's cloud or its hub. Each device keeps its own line on the Problem List.
 
 ## Set Quiet Hours
 

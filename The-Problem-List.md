@@ -15,7 +15,7 @@ A device appears once, even when several things are wrong. Each line starts with
 | Never reported | Device Sentinel has not heard from it since it first saw it. |
 | Low battery | The device works. Its battery is at or below your threshold. |
 | Battery falling | The device works. Its battery is dropping fast. |
-| Signal stuck | The device works. Its [signal](Signal-Strength) reading hasn't changed in three days. |
+| Signal railed | The device works. Its [signal](Signal-Strength) reading has been stuck at the end of the scale for three days. |
 
 On the dashboard, red means the device isn't working. Amber means it works and needs your attention.
 
